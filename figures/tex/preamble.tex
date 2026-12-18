@@ -1,0 +1,96 @@
+% Packages, colours and styles shared by the paper's figures (from the paper's preamble).
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+% The template loads inconsolata for typewriter text; it is skipped only where the package is not installed.
+\IfFileExists{inconsolata.sty}{\usepackage{inconsolata}}{}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{amsthm}
+\theoremstyle{plain}\newtheorem{proposition}{Proposition}\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}\newtheorem{definition}{Definition}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage[normalem]{ulem}
+\usepackage{pifont}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,shadows,patterns}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\definecolor{cLingua}{HTML}{0072B2}     % LLMLingua, circle
+\definecolor{cLinguaTwo}{HTML}{D55E00}  % LLMLingua-2, square
+\definecolor{cSelCon}{HTML}{009E73}     % Selective Context, diamond
+\definecolor{cRecomp}{HTML}{8E44AD}     % RECOMP, plus
+\definecolor{cLong}{HTML}{CC79A7}       % LongLLMLingua, triangle
+\definecolor{cRandom}{HTML}{7A7A7A}     % random deletion, cross
+\definecolor{cSAE}{HTML}{34495E}        % Standardized American English
+\definecolor{cAAE}{HTML}{B8336A}        % African American English
+\definecolor{cInk}{HTML}{111111}\definecolor{cInkTwo}{HTML}{4D4D4D}
+\definecolor{cOk}{HTML}{1E8449}\definecolor{cBad}{HTML}{C0392B}\definecolor{cWarn}{HTML}{F2B134}
+\definecolor{cBot}{HTML}{F4C542}\definecolor{cBotDark}{HTML}{D39E12}
+\definecolor{cSkin}{HTML}{F1C27D}\definecolor{cShirt}{HTML}{7FB3D5}
+\colorlet{cPanel}{black!4}
+\newcommand{\figfont}{\fontsize{7.3}{8.4}\selectfont}
+\newcommand{\gone}[1]{{\color{cInkTwo}\sout{#1}}}
+% Inline markers (legends, Figure 2 and captions)
+\newcommand{\mkLingua}{\tikz[baseline=-0.6ex,sharp corners]\draw[black,line width=0.3pt,fill=cLingua] (0,0) circle (0.065);}
+\newcommand{\mkLinguaTwo}{\tikz[baseline=-0.6ex,sharp corners]\draw[black,line width=0.3pt,fill=cLinguaTwo] (-0.06,-0.06) rectangle (0.06,0.06);}
+\newcommand{\mkSelCon}{\tikz[baseline=-0.6ex,sharp corners]\draw[black,line width=0.3pt,fill=cSelCon] (0,0.085) -- (0.075,0) -- (0,-0.085) -- (-0.075,0) -- cycle;}
+\newcommand{\mkRecomp}{\tikz[baseline=-0.6ex,sharp corners]\draw[black,line width=0.3pt,fill=cRecomp] (-0.025,-0.085) -- (0.025,-0.085) -- (0.025,-0.025) -- (0.085,-0.025) -- (0.085,0.025) -- (0.025,0.025) -- (0.025,0.085) -- (-0.025,0.085) -- (-0.025,0.025) -- (-0.085,0.025) -- (-0.085,-0.025) -- (-0.025,-0.025) -- cycle;}
+\newcommand{\mkLong}{\tikz[baseline=-0.6ex,sharp corners]\draw[black,line width=0.3pt,fill=cLong] (0,0.075) -- (0.075,-0.06) -- (-0.075,-0.06) -- cycle;}
+\newcommand{\mkRandom}{\tikz[baseline=-0.6ex,sharp corners]\draw[cRandom,line width=1.1pt] (-0.06,-0.06) -- (0.06,0.06) (-0.06,0.06) -- (0.06,-0.06);}
+\newcommand{\mkHollow}{\tikz[baseline=-0.6ex,sharp corners]\draw[cInk,line width=0.7pt,fill=white] (0,0) circle (0.06);}
+\newcommand{\mkFilled}{\tikz[baseline=-0.6ex,sharp corners]\draw[black,line width=0.3pt,fill=cInk] (0,0) circle (0.065);}
+\newcommand{\mkTri}{\tikz[baseline=-0.6ex,sharp corners]\draw[black,line width=0.3pt,fill=cInk] (0,0.075) -- (0.075,-0.06) -- (-0.075,-0.06) -- cycle;}
+\newcommand{\stepno}[1]{\tikz[baseline=-0.6ex]\node[circle,fill=black,text=white,inner sep=0.6pt,minimum size=3.1mm,font=\fontsize{6.3}{6.3}\selectfont\bfseries] {#1};}
+\newcommand{\varSAE}{\tikz[baseline=-0.6ex]\node[draw=black,line width=0.4pt,fill=cSAE,text=white,rounded corners=1pt,inner xsep=1.6pt,inner ysep=0.9pt,font=\figfont\bfseries] {SAE};}
+\newcommand{\varAAE}{\tikz[baseline=-0.6ex]\node[draw=black,line width=0.4pt,fill=cAAE,text=white,rounded corners=1pt,inner xsep=1.6pt,inner ysep=0.9pt,font=\figfont\bfseries] {AAE};}
+\tikzset{
+  nohy/.style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\raggedright}},
+  figarrow/.style={-{Latex[length=1.6mm,width=1.3mm]},line width=0.65pt,black},
+  boxtext/.style={anchor=north west,align=left,inner sep=0pt},
+  blackbox/.style={draw=black,line width=0.6pt,rounded corners=2.5pt},
+  shadowbox/.style={blackbox,drop shadow={shadow xshift=0.7pt,shadow yshift=-0.7pt,opacity=0.28,fill=black}},
+  figframe/.style={draw=black,line width=0.9pt,rounded corners=6pt},
+  paneltab/.style={draw=black,line width=0.55pt,rounded corners=2pt,fill=#1,font=\figfont\bfseries,inner xsep=3pt,inner ysep=1.6pt,text=black},
+  paneltab/.default=cPanel,
+  legendbox/.style={draw=black,line width=0.55pt,rounded corners=2pt,fill=white,font=\figfont,every picture/.append style={scale=1.3},inner xsep=4pt,inner ysep=2pt},
+  % human and LLM icons (used in Figures 1 and 2 only)
+  person/.pic={\draw[black,line width=0.5pt,fill=cShirt] (-0.21,-0.12) .. controls (-0.21,0.11) and (-0.12,0.155) .. (0,0.155) .. controls (0.12,0.155) and (0.21,0.11) .. (0.21,-0.12) -- cycle;
+    \draw[black,line width=0.5pt,fill=cSkin] (0,0.29) circle (0.115);},
+  bot/.pic={\draw[black,line width=0.5pt] (0,0.31) -- (0,0.40); \draw[black,line width=0.4pt,fill=cBad] (0,0.43) circle (0.04);
+    \draw[black,line width=0.55pt,fill=cBot,rounded corners=1.6pt] (-0.22,0.03) rectangle (0.22,0.31);
+    \draw[black,line width=0.3pt,fill=white] (-0.09,0.18) circle (0.055) (0.09,0.18) circle (0.055);
+    \fill[black] (-0.09,0.18) circle (0.025) (0.09,0.18) circle (0.025);
+    \draw[black,line width=0.45pt] (-0.06,0.085) -- (0.06,0.085);
+    \draw[black,line width=0.55pt,fill=cBotDark,rounded corners=1.6pt] (-0.17,-0.25) rectangle (0.17,0.0);
+    \draw[black,line width=0.3pt,fill=white] (-0.08,-0.17) rectangle (0.08,-0.07);},
+}
+% pgfplots: one axis style and one style per compressor (filled = rendered or significant, hollow = the contrast)
+\pgfplotsset{
+  paper/.style={scale only axis,axis line style={black,line width=0.6pt},
+    tick style={black,line width=0.5pt},major tick length=2pt,tick align=outside,
+    xtick pos=bottom,ytick pos=left,ymajorgrids,grid style={black!13,line width=0.35pt},
+    tick label style={font=\figfont},label style={font=\figfont},ylabel near ticks,
+    title style={paneltab,yshift=-1pt},
+    yticklabel style={/pgf/number format/fixed},
+    extra y ticks={0},extra y tick labels={},extra y tick style={grid=major,major grid style={black,line width=0.6pt},tick style={draw=none}},
+    every axis plot/.append style={line width=0.75pt}},
+  ci/.style={error bars/.cd,y dir=both,y explicit,error bar style={line width=0.75pt,solid},error mark options={rotate=90,mark size=1.3pt,line width=0.6pt},/pgfplots/.cd},
+  cix/.style={error bars/.cd,x dir=both,x explicit,error bar style={line width=0.75pt,solid},error mark options={mark size=1.3pt,line width=0.6pt},/pgfplots/.cd},
+  pL1/.style={only marks,color=cLingua,mark=*,mark size=1.9pt,mark options={draw=black,line width=0.3pt,fill=cLingua,solid}},
+  pL1h/.style={only marks,color=cLingua,mark=*,mark size=1.7pt,mark options={draw=cLingua,line width=0.85pt,fill=white,solid}},
+  pL2/.style={only marks,color=cLinguaTwo,mark=square*,mark size=1.7pt,mark options={draw=black,line width=0.3pt,fill=cLinguaTwo,solid}},
+  pL2h/.style={only marks,color=cLinguaTwo,mark=square*,mark size=1.5pt,mark options={draw=cLinguaTwo,line width=0.85pt,fill=white,solid}},
+  pSC/.style={only marks,color=cSelCon,mark=diamond*,mark size=2.5pt,mark options={draw=black,line width=0.3pt,fill=cSelCon,solid}},
+  pSCh/.style={only marks,color=cSelCon,mark=diamond*,mark size=2.3pt,mark options={draw=cSelCon,line width=0.85pt,fill=white,solid}},
+  pR/.style={only marks,color=cRandom,mark=x,mark size=2.1pt,mark options={line width=1.1pt,solid}},
+  pRh/.style={only marks,color=cRandom!75,mark=x,mark size=2.1pt,mark options={line width=0.8pt,solid}},
+  pRC/.style={only marks,color=cRecomp,mark=+,mark size=2.2pt,mark options={line width=1.1pt,solid}},
+  pTri/.style={only marks,color=cInk,mark=triangle*,mark size=2.2pt,mark options={draw=black,line width=0.3pt,fill=cInk,solid}},
+}

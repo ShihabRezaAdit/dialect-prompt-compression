@@ -1,0 +1,195 @@
+{
+ "config_sha256": "9738764fcf201b6ab3205982414cf4ef1e0128b25e134e16eb2fd0524f88f541",
+ "note": "read-only; runs/mechanism unchanged",
+ "rate": 0.5,
+ "results": {
+  "squad": {
+   "mb_keep_share": {
+    "distinct_feature_values": 4985,
+    "distinct_survival_values": 36,
+    "ops": 23516,
+    "share_survival_diff_zero": 0.8354311957815955,
+    "spearman_scorer_analysis_method": 0.12026730422468213,
+    "spearman_tie_averaged": 0.19926322533502733,
+    "survival": "surv_L2"
+   },
+   "mb_log_freq": {
+    "distinct_feature_values": 5215,
+    "distinct_survival_values": 37,
+    "ops": 25277,
+    "share_survival_diff_zero": 0.8281046010206907,
+    "spearman_scorer_analysis_method": -0.10658021284335757,
+    "spearman_tie_averaged": -0.17155537005029797,
+    "survival": "surv_L2"
+   },
+   "score_L1": {
+    "distinct_feature_values": 24976,
+    "distinct_survival_values": 44,
+    "ops": 25277,
+    "share_survival_diff_zero": 0.713177987894133,
+    "spearman_scorer_analysis_method": 0.0012102441071046184,
+    "spearman_tie_averaged": 0.0027260002416249892,
+    "survival": "surv_L1"
+   },
+   "score_L2": {
+    "distinct_feature_values": 25271,
+    "distinct_survival_values": 37,
+    "ops": 25271,
+    "share_survival_diff_zero": 0.8281033595821297,
+    "spearman_scorer_analysis_method": 0.36786140088054814,
+    "spearman_tie_averaged": 0.5576999072494079,
+    "survival": "surv_L2"
+   },
+   "score_SC": {
+    "distinct_feature_values": 24905,
+    "distinct_survival_values": 38,
+    "ops": 25277,
+    "share_survival_diff_zero": 0.6905487201804011,
+    "spearman_scorer_analysis_method": 0.3709064829963889,
+    "spearman_tie_averaged": 0.4506968167126073,
+    "survival": "surv_SC"
+   }
+  },
+  "tweets": {
+   "mb_keep_share": {
+    "distinct_feature_values": 21570,
+    "distinct_survival_values": 391,
+    "ops": 37432,
+    "share_survival_diff_zero": 0.5318176960889078,
+    "spearman_scorer_analysis_method": 0.1572702755082021,
+    "spearman_tie_averaged": 0.17062085375819608,
+    "survival": "surv_L2"
+   },
+   "mb_log_freq": {
+    "distinct_feature_values": 24989,
+    "distinct_survival_values": 402,
+    "ops": 46988,
+    "share_survival_diff_zero": 0.5400314974035924,
+    "spearman_scorer_analysis_method": -0.10526892310113135,
+    "spearman_tie_averaged": -0.11245435770192798,
+    "survival": "surv_L2"
+   },
+   "score_L1": {
+    "distinct_feature_values": 45393,
+    "distinct_survival_values": 379,
+    "ops": 46988,
+    "share_survival_diff_zero": 0.48842257597684513,
+    "spearman_scorer_analysis_method": -0.04128870277295894,
+    "spearman_tie_averaged": -0.04445165311714686,
+    "survival": "surv_L1"
+   },
+   "score_L2": {
+    "distinct_feature_values": 46973,
+    "distinct_survival_values": 402,
+    "ops": 46988,
+    "share_survival_diff_zero": 0.5400314974035924,
+    "spearman_scorer_analysis_method": 0.4754407463771182,
+    "spearman_tie_averaged": 0.5203751443576999,
+    "survival": "surv_L2"
+   },
+   "score_SC": {
+    "distinct_feature_values": 46254,
+    "distinct_survival_values": 462,
+    "ops": 46988,
+    "share_survival_diff_zero": 0.41267983314888906,
+    "spearman_scorer_analysis_method": 0.6018966595751643,
+    "spearman_tie_averaged": 0.6252303776263083,
+    "survival": "surv_SC"
+   }
+  },
+  "tweets_long": {
+   "mb_keep_share": {
+    "distinct_feature_values": 13381,
+    "distinct_survival_values": 329,
+    "ops": 21660,
+    "share_survival_diff_zero": 0.5347645429362881,
+    "spearman_scorer_analysis_method": 0.15577364805642419,
+    "spearman_tie_averaged": 0.16991148324670133,
+    "survival": "surv_L2"
+   },
+   "mb_log_freq": {
+    "distinct_feature_values": 15573,
+    "distinct_survival_values": 337,
+    "ops": 26997,
+    "share_survival_diff_zero": 0.5460236322554358,
+    "spearman_scorer_analysis_method": -0.10636140371440417,
+    "spearman_tie_averaged": -0.12024960557778662,
+    "survival": "surv_L2"
+   },
+   "score_L1": {
+    "distinct_feature_values": 26430,
+    "distinct_survival_values": 319,
+    "ops": 26997,
+    "share_survival_diff_zero": 0.4743860428936548,
+    "spearman_scorer_analysis_method": -0.03115014064147221,
+    "spearman_tie_averaged": -0.03299902868609039,
+    "survival": "surv_L1"
+   },
+   "score_L2": {
+    "distinct_feature_values": 26994,
+    "distinct_survival_values": 337,
+    "ops": 26997,
+    "share_survival_diff_zero": 0.5460236322554358,
+    "spearman_scorer_analysis_method": 0.4965837724715386,
+    "spearman_tie_averaged": 0.5412601441058972,
+    "survival": "surv_L2"
+   },
+   "score_SC": {
+    "distinct_feature_values": 26697,
+    "distinct_survival_values": 386,
+    "ops": 26997,
+    "share_survival_diff_zero": 0.41245323554469016,
+    "spearman_scorer_analysis_method": 0.6109921069322657,
+    "spearman_tie_averaged": 0.63170546894444,
+    "survival": "surv_SC"
+   }
+  },
+  "tweets_short": {
+   "mb_keep_share": {
+    "distinct_feature_values": 9674,
+    "distinct_survival_values": 248,
+    "ops": 15772,
+    "share_survival_diff_zero": 0.5277707329444585,
+    "spearman_scorer_analysis_method": 0.15757025998456026,
+    "spearman_tie_averaged": 0.1719300996671667,
+    "survival": "surv_L2"
+   },
+   "mb_log_freq": {
+    "distinct_feature_values": 11467,
+    "distinct_survival_values": 254,
+    "ops": 19991,
+    "share_survival_diff_zero": 0.531939372717723,
+    "spearman_scorer_analysis_method": -0.09344429282692916,
+    "spearman_tie_averaged": -0.10198578582923848,
+    "survival": "surv_L2"
+   },
+   "score_L1": {
+    "distinct_feature_values": 19267,
+    "distinct_survival_values": 235,
+    "ops": 19991,
+    "share_survival_diff_zero": 0.5073783202441099,
+    "spearman_scorer_analysis_method": -0.05336659184300297,
+    "spearman_tie_averaged": -0.060819493585417654,
+    "survival": "surv_L1"
+   },
+   "score_L2": {
+    "distinct_feature_values": 19988,
+    "distinct_survival_values": 254,
+    "ops": 19991,
+    "share_survival_diff_zero": 0.531939372717723,
+    "spearman_scorer_analysis_method": 0.4546003290434235,
+    "spearman_tie_averaged": 0.4935625669474856,
+    "survival": "surv_L2"
+   },
+   "score_SC": {
+    "distinct_feature_values": 19700,
+    "distinct_survival_values": 275,
+    "ops": 19991,
+    "share_survival_diff_zero": 0.4129858436296333,
+    "spearman_scorer_analysis_method": 0.593952861960621,
+    "spearman_tie_averaged": 0.6170386259814258,
+    "survival": "surv_SC"
+   }
+  }
+ }
+}

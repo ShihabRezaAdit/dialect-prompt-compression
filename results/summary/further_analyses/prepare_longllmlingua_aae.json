@@ -1,0 +1,22 @@
+{
+ "keep_checks": {
+  "AAVE": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 9508,
+   "without_reference": 0
+  },
+  "SAE": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 9508,
+   "without_reference": 0
+  }
+ },
+ "prompts_per_model": 28524,
+ "questions": 9508,
+ "words_kept_by_LL": {
+  "AAVE": 0.48578758446987463,
+  "SAE": 0.481336514772478
+ }
+}

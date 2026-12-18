@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dialect_compression"
+version = "0.1.0"
+description = "Prompt compression and dialect: code and results"
+requires-python = ">=3.10"
+dependencies = ["pyyaml", "numpy"]
+
+[project.optional-dependencies]
+analysis = ["scipy", "openpyxl"]   # analysis steps and the CPU checks (env-stats; versions in envs/lock/)
+
+[tool.setuptools.packages.find]
+where = ["src"]

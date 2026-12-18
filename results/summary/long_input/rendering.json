@@ -1,0 +1,14 @@
+{
+ "drawn": 2000,
+ "jobs": {
+  "CTX": 19728,
+  "LL": 3288,
+  "SC": 98184
+ },
+ "unusable": {
+  "answer_lost": 85,
+  "limit": 0,
+  "rendering": 271
+ },
+ "usable": 1644
+}

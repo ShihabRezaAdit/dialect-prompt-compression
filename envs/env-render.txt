@@ -1,0 +1,12 @@
+# Rendering: Multi-VALUE value-nlp 0.3 with its spaCy and Stanza models.
+# value-nlp pins spacy==3.7.4, whose compiled extensions need numpy 1.x.
+value-nlp==0.3
+numpy<2
+# stanza 1.8.2 loads its models with torch.load defaults from before PyTorch 2.6 (weights_only=False);
+# torch>=2.6 refuses them.
+torch<2.6
+# Stanza's coreference model (used by Multi-VALUE) imports peft and transformers; transformers 5
+# needs torch>=2.6, so both stay on releases that support torch 2.5.
+transformers>=4.40,<4.50
+peft<0.15
+openpyxl

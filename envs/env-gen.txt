@@ -1,0 +1,5 @@
+# Generation, plus dataset download and item sampling.
+vllm==0.34.0
+datasets
+huggingface_hub
+openpyxl

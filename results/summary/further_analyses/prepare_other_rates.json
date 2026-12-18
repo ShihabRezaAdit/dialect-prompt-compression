@@ -1,0 +1,44 @@
+{
+ "keep_checks": {
+  "RL1|0.33": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 4109,
+   "without_reference": 0
+  },
+  "RL1|0.75": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 4109,
+   "without_reference": 0
+  },
+  "RSC|0.33": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 4109,
+   "without_reference": 0
+  },
+  "RSC|0.75": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 4109,
+   "without_reference": 0
+  },
+  "R|0.33": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 4109,
+   "without_reference": 0
+  },
+  "R|0.75": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 4109,
+   "without_reference": 0
+  }
+ },
+ "prompts_per_model": {
+  "0.33": 114312,
+  "0.75": 114312
+ }
+}

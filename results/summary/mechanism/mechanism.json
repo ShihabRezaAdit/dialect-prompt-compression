@@ -1,0 +1,980 @@
+{
+ "coverage": {
+  "L1": {
+   "expected": 38667,
+   "failed": 0,
+   "texts": 38667
+  },
+  "L2": {
+   "expected": 38667,
+   "failed": 0,
+   "texts": 38667
+  },
+  "SC": {
+   "expected": 38667,
+   "failed": 0,
+   "texts": 38667
+  }
+ },
+ "median_aae_words": 14.0,
+ "meetingbank": true,
+ "rate": 0.5,
+ "results": {
+  "squad": {
+   "mb_keep_share": {
+    "ci95": [
+     0.0028981167607958986,
+     0.008852172938638473
+    ],
+    "estimate": 0.00582284183018536,
+    "n_clusters": 2027,
+    "n_ops": 23516,
+    "spearman_op_level": 0.12026730422468213,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.18211955942387903,
+      "ops": 4697,
+      "quantile": 1,
+      "survival_diff_mean": -0.23215451605381351
+     },
+     {
+      "feature_mean": -0.025169087536736943,
+      "ops": 2342,
+      "quantile": 2,
+      "survival_diff_mean": -0.12877882152006834
+     },
+     {
+      "feature_mean": 0.00022951550516111562,
+      "ops": 6837,
+      "quantile": 3,
+      "survival_diff_mean": -0.016978694359124375
+     },
+     {
+      "feature_mean": 0.026891806959015437,
+      "ops": 4935,
+      "quantile": 4,
+      "survival_diff_mean": -0.04761264864288381
+     },
+     {
+      "feature_mean": 0.19115538019529446,
+      "ops": 4705,
+      "quantile": 5,
+      "survival_diff_mean": -0.03573402155761348
+     }
+    ]
+   },
+   "mb_log_freq": {
+    "ci95": [
+     -0.48429006474605546,
+     -0.38623810132492153
+    ],
+    "estimate": -0.4335085285362997,
+    "n_clusters": 2035,
+    "n_ops": 25277,
+    "spearman_op_level": -0.10658021284335757,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -3.7585959591717955,
+      "ops": 4922,
+      "quantile": 1,
+      "survival_diff_mean": -0.03615339140211357
+     },
+     {
+      "feature_mean": -1.4471915205594883,
+      "ops": 2723,
+      "quantile": 2,
+      "survival_diff_mean": -0.00829966948218876
+     },
+     {
+      "feature_mean": -0.5988237490401251,
+      "ops": 7378,
+      "quantile": 3,
+      "survival_diff_mean": -0.028924473015012456
+     },
+     {
+      "feature_mean": 0.5239859305098156,
+      "ops": 5196,
+      "quantile": 4,
+      "survival_diff_mean": -0.12424300744162177
+     },
+     {
+      "feature_mean": 2.4350461579595777,
+      "ops": 5058,
+      "quantile": 5,
+      "survival_diff_mean": -0.166556280479768
+     }
+    ]
+   },
+   "score_L1": {
+    "ci95": [
+     3.9428560372247685,
+     4.089203972220495
+    ],
+    "estimate": 4.015299137373714,
+    "n_clusters": 2035,
+    "n_ops": 25277,
+    "spearman_op_level": 0.0012102441071046184,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.1791293398383315,
+      "ops": 5056,
+      "quantile": 1,
+      "survival_diff_mean": 0.12218980748945146
+     },
+     {
+      "feature_mean": 1.6784709027047418,
+      "ops": 5055,
+      "quantile": 2,
+      "survival_diff_mean": 0.06827563468513023
+     },
+     {
+      "feature_mean": 3.1545032457338174,
+      "ops": 5055,
+      "quantile": 3,
+      "survival_diff_mean": 0.09958927982666854
+     },
+     {
+      "feature_mean": 4.87767829794249,
+      "ops": 5055,
+      "quantile": 4,
+      "survival_diff_mean": 0.11336630398944937
+     },
+     {
+      "feature_mean": 8.66239393201526,
+      "ops": 5056,
+      "quantile": 5,
+      "survival_diff_mean": 0.11111845575172107
+     }
+    ]
+   },
+   "score_L2": {
+    "ci95": [
+     -0.07400752811595232,
+     -0.06527331546308793
+    ],
+    "estimate": -0.06958894051155325,
+    "n_clusters": 2035,
+    "n_ops": 25271,
+    "spearman_op_level": 0.36786140088054814,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.3846809655277378,
+      "ops": 5054,
+      "quantile": 1,
+      "survival_diff_mean": -0.4603640209546423
+     },
+     {
+      "feature_mean": -0.06190107439185519,
+      "ops": 5054,
+      "quantile": 2,
+      "survival_diff_mean": -0.052113837224640545
+     },
+     {
+      "feature_mean": -0.006940264039733502,
+      "ops": 5055,
+      "quantile": 3,
+      "survival_diff_mean": -0.00044510385756676556
+     },
+     {
+      "feature_mean": -0.000633262896752062,
+      "ops": 5053,
+      "quantile": 4,
+      "survival_diff_mean": 0.00019790223629527018
+     },
+     {
+      "feature_mean": 0.13430037955755877,
+      "ops": 5055,
+      "quantile": 5,
+      "survival_diff_mean": 0.13617270178413393
+     }
+    ]
+   },
+   "score_SC": {
+    "ci95": [
+     2.8096720165132796,
+     2.9009736433813633
+    ],
+    "estimate": 2.857489110931944,
+    "n_clusters": 2035,
+    "n_ops": 25277,
+    "spearman_op_level": 0.3709064829963889,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.1750297821898583,
+      "ops": 5056,
+      "quantile": 1,
+      "survival_diff_mean": -0.11547995780590715
+     },
+     {
+      "feature_mean": 1.5199491982832942,
+      "ops": 5055,
+      "quantile": 2,
+      "survival_diff_mean": 0.08986482030992417
+     },
+     {
+      "feature_mean": 2.485895137736477,
+      "ops": 5055,
+      "quantile": 3,
+      "survival_diff_mean": 0.22655456643587207
+     },
+     {
+      "feature_mean": 3.7062688114670412,
+      "ops": 5055,
+      "quantile": 4,
+      "survival_diff_mean": 0.34507518796992476
+     },
+     {
+      "feature_mean": 6.248538791224843,
+      "ops": 5056,
+      "quantile": 5,
+      "survival_diff_mean": 0.4691658190174805
+     }
+    ]
+   },
+   "surv_L1": {
+    "ci95": [
+     0.1071862252572804,
+     0.12326354928632363
+    ],
+    "estimate": 0.11517819951950858,
+    "n_clusters": 2035,
+    "n_ops": 25277
+   },
+   "surv_L2": {
+    "ci95": [
+     -0.087384058379041,
+     -0.07466319029178527
+    ],
+    "estimate": -0.08084153898953622,
+    "n_clusters": 2035,
+    "n_ops": 25277
+   },
+   "surv_SC": {
+    "ci95": [
+     0.20267319420726068,
+     0.21706730787251172
+    ],
+    "estimate": 0.2097978317569289,
+    "n_clusters": 2035,
+    "n_ops": 25277
+   }
+  },
+  "tweets": {
+   "mb_keep_share": {
+    "ci95": [
+     0.07221230026679211,
+     0.07892737105877454
+    ],
+    "estimate": 0.07557794732828232,
+    "n_clusters": 15533,
+    "n_ops": 37432,
+    "spearman_op_level": 0.1572702755082021,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.26567957871679415,
+      "ops": 7487,
+      "quantile": 1,
+      "survival_diff_mean": -0.10001278397223524
+     },
+     {
+      "feature_mean": -0.06436983613219138,
+      "ops": 7486,
+      "quantile": 2,
+      "survival_diff_mean": -0.03247811903752268
+     },
+     {
+      "feature_mean": 0.025062097001308833,
+      "ops": 7484,
+      "quantile": 3,
+      "survival_diff_mean": 0.00980096095346652
+     },
+     {
+      "feature_mean": 0.1743778303454696,
+      "ops": 7488,
+      "quantile": 4,
+      "survival_diff_mean": 0.08249822330771939
+     },
+     {
+      "feature_mean": 0.5413719700945226,
+      "ops": 7487,
+      "quantile": 5,
+      "survival_diff_mean": 0.08572181244335063
+     }
+    ]
+   },
+   "mb_log_freq": {
+    "ci95": [
+     -4.281091829568406,
+     -4.180030417154148
+    ],
+    "estimate": -4.230360676151061,
+    "n_clusters": 16323,
+    "n_ops": 46988,
+    "spearman_op_level": -0.10526892310113135,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -10.344757226207994,
+      "ops": 9359,
+      "quantile": 1,
+      "survival_diff_mean": 0.05189690968101809
+     },
+     {
+      "feature_mean": -7.313535692404037,
+      "ops": 9436,
+      "quantile": 2,
+      "survival_diff_mean": 0.026816524176456916
+     },
+     {
+      "feature_mean": -4.618975809053645,
+      "ops": 9389,
+      "quantile": 3,
+      "survival_diff_mean": 0.03423336476357484
+     },
+     {
+      "feature_mean": -1.791279754068497,
+      "ops": 9376,
+      "quantile": 4,
+      "survival_diff_mean": 0.02716160684960341
+     },
+     {
+      "feature_mean": 1.6803049388629625,
+      "ops": 9428,
+      "quantile": 5,
+      "survival_diff_mean": -0.1059644469752658
+     }
+    ]
+   },
+   "score_L1": {
+    "ci95": [
+     4.236775082250901,
+     4.33148322045221
+    ],
+    "estimate": 4.283655138419731,
+    "n_clusters": 16323,
+    "n_ops": 46988,
+    "spearman_op_level": -0.04128870277295894,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.8430324949366232,
+      "ops": 9398,
+      "quantile": 1,
+      "survival_diff_mean": -0.012699456664073674
+     },
+     {
+      "feature_mean": 1.936171408937692,
+      "ops": 9397,
+      "quantile": 2,
+      "survival_diff_mean": -0.06949754436001834
+     },
+     {
+      "feature_mean": 3.70067675762268,
+      "ops": 9398,
+      "quantile": 3,
+      "survival_diff_mean": -0.08514080192323803
+     },
+     {
+      "feature_mean": 5.831970291312279,
+      "ops": 9397,
+      "quantile": 4,
+      "survival_diff_mean": -0.07188056060516299
+     },
+     {
+      "feature_mean": 10.525616735574701,
+      "ops": 9398,
+      "quantile": 5,
+      "survival_diff_mean": -0.05443774853223672
+     }
+    ]
+   },
+   "score_L2": {
+    "ci95": [
+     0.08689750679707238,
+     0.09297156403809737
+    ],
+    "estimate": 0.0898644434659442,
+    "n_clusters": 16323,
+    "n_ops": 46988,
+    "spearman_op_level": 0.4754407463771182,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.28746771404547855,
+      "ops": 9398,
+      "quantile": 1,
+      "survival_diff_mean": -0.3014155658927544
+     },
+     {
+      "feature_mean": -0.01323595737779763,
+      "ops": 9397,
+      "quantile": 2,
+      "survival_diff_mean": -0.05869242109270044
+     },
+     {
+      "feature_mean": 0.06088799205620944,
+      "ops": 9398,
+      "quantile": 3,
+      "survival_diff_mean": -0.013071422363601813
+     },
+     {
+      "feature_mean": 0.21301384695584216,
+      "ops": 9397,
+      "quantile": 4,
+      "survival_diff_mean": 0.06848503395222791
+     },
+     {
+      "feature_mean": 0.5066426557783416,
+      "ops": 9398,
+      "quantile": 5,
+      "survival_diff_mean": 0.3382978201670815
+     }
+    ]
+   },
+   "score_SC": {
+    "ci95": [
+     2.506823630278031,
+     2.567525966405076
+    ],
+    "estimate": 2.537055340185242,
+    "n_clusters": 16323,
+    "n_ops": 46988,
+    "spearman_op_level": 0.6018966595751643,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -1.1794614043919869,
+      "ops": 9398,
+      "quantile": 1,
+      "survival_diff_mean": -0.3696563601574079
+     },
+     {
+      "feature_mean": 1.001090742630972,
+      "ops": 9397,
+      "quantile": 2,
+      "survival_diff_mean": -0.10408896135891874
+     },
+     {
+      "feature_mean": 2.3505645350050606,
+      "ops": 9398,
+      "quantile": 3,
+      "survival_diff_mean": 0.08797815111007727
+     },
+     {
+      "feature_mean": 3.796823310985697,
+      "ops": 9397,
+      "quantile": 4,
+      "survival_diff_mean": 0.294109918926234
+     },
+     {
+      "feature_mean": 6.638689814702107,
+      "ops": 9398,
+      "quantile": 5,
+      "survival_diff_mean": 0.5521971727915754
+     }
+    ]
+   },
+   "surv_L1": {
+    "ci95": [
+     -0.053774864207420246,
+     -0.0443761806412817
+    ],
+    "estimate": -0.04906813443526963,
+    "n_clusters": 16323,
+    "n_ops": 46988
+   },
+   "surv_L2": {
+    "ci95": [
+     0.005413394424168331,
+     0.013415168832635046
+    ],
+    "estimate": 0.009476061335738514,
+    "n_clusters": 16323,
+    "n_ops": 46988
+   },
+   "surv_SC": {
+    "ci95": [
+     0.10172826201534199,
+     0.11184790934449691
+    ],
+    "estimate": 0.10666846185807967,
+    "n_clusters": 16323,
+    "n_ops": 46988
+   }
+  },
+  "tweets_long": {
+   "mb_keep_share": {
+    "ci95": [
+     0.07020373363472339,
+     0.07881784208169644
+    ],
+    "estimate": 0.07466976052923913,
+    "n_clusters": 7621,
+    "n_ops": 21660,
+    "spearman_op_level": 0.15577364805642419,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.26453526809509703,
+      "ops": 4331,
+      "quantile": 1,
+      "survival_diff_mean": -0.10441721901648289
+     },
+     {
+      "feature_mean": -0.06360330502650059,
+      "ops": 4333,
+      "quantile": 2,
+      "survival_diff_mean": -0.03536924163423025
+     },
+     {
+      "feature_mean": 0.025634675102555602,
+      "ops": 4332,
+      "quantile": 3,
+      "survival_diff_mean": 0.004321670756220462
+     },
+     {
+      "feature_mean": 0.17610857015518874,
+      "ops": 4332,
+      "quantile": 4,
+      "survival_diff_mean": 0.07865631412217845
+     },
+     {
+      "feature_mean": 0.542664689811107,
+      "ops": 4332,
+      "quantile": 5,
+      "survival_diff_mean": 0.0769050375356138
+     }
+    ]
+   },
+   "mb_log_freq": {
+    "ci95": [
+     -4.153494048584565,
+     -4.021365839633798
+    ],
+    "estimate": -4.087230121815798,
+    "n_clusters": 7885,
+    "n_ops": 26997,
+    "spearman_op_level": -0.10636140371440417,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -10.271808380081493,
+      "ops": 5400,
+      "quantile": 1,
+      "survival_diff_mean": 0.04750068122086097
+     },
+     {
+      "feature_mean": -7.195252346483467,
+      "ops": 5355,
+      "quantile": 2,
+      "survival_diff_mean": 0.028288634622891003
+     },
+     {
+      "feature_mean": -4.5279703306708825,
+      "ops": 5443,
+      "quantile": 3,
+      "survival_diff_mean": 0.03376736326146168
+     },
+     {
+      "feature_mean": -1.7022522437446534,
+      "ops": 5398,
+      "quantile": 4,
+      "survival_diff_mean": 0.016628324280168617
+     },
+     {
+      "feature_mean": 1.7491575008154578,
+      "ops": 5401,
+      "quantile": 5,
+      "survival_diff_mean": -0.1113793086298178
+     }
+    ]
+   },
+   "score_L1": {
+    "ci95": [
+     3.913651128910607,
+     4.033823536497924
+    ],
+    "estimate": 3.9730367591228024,
+    "n_clusters": 7885,
+    "n_ops": 26997,
+    "spearman_op_level": -0.03115014064147221,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.9250871196638784,
+      "ops": 5400,
+      "quantile": 1,
+      "survival_diff_mean": -0.020233786200572704
+     },
+     {
+      "feature_mean": 1.7206565417578752,
+      "ops": 5399,
+      "quantile": 2,
+      "survival_diff_mean": -0.07376747531370781
+     },
+     {
+      "feature_mean": 3.4214373535699574,
+      "ops": 5399,
+      "quantile": 3,
+      "survival_diff_mean": -0.0855355626657516
+     },
+     {
+      "feature_mean": 5.485924784566498,
+      "ops": 5399,
+      "quantile": 4,
+      "survival_diff_mean": -0.07446131008669409
+     },
+     {
+      "feature_mean": 10.160990545772517,
+      "ops": 5400,
+      "quantile": 5,
+      "survival_diff_mean": -0.0520479450729877
+     }
+    ]
+   },
+   "score_L2": {
+    "ci95": [
+     0.07988174009467189,
+     0.08772370270337501
+    ],
+    "estimate": 0.08375355106282173,
+    "n_clusters": 7885,
+    "n_ops": 26997,
+    "spearman_op_level": 0.4965837724715386,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.2759050861458113,
+      "ops": 5400,
+      "quantile": 1,
+      "survival_diff_mean": -0.3163189349231016
+     },
+     {
+      "feature_mean": -0.013603591525152314,
+      "ops": 5399,
+      "quantile": 2,
+      "survival_diff_mean": -0.05969384278338251
+     },
+     {
+      "feature_mean": 0.0561220019561252,
+      "ops": 5399,
+      "quantile": 3,
+      "survival_diff_mean": -0.015171957658304171
+     },
+     {
+      "feature_mean": 0.20103732886338013,
+      "ops": 5399,
+      "quantile": 4,
+      "survival_diff_mean": 0.06491277855221902
+     },
+     {
+      "feature_mean": 0.49030785382473924,
+      "ops": 5400,
+      "quantile": 5,
+      "survival_diff_mean": 0.3410821736205658
+     }
+    ]
+   },
+   "score_SC": {
+    "ci95": [
+     2.366587309226096,
+     2.44977091060583
+    ],
+    "estimate": 2.4079147982506455,
+    "n_clusters": 7885,
+    "n_ops": 26997,
+    "spearman_op_level": 0.6109921069322657,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -1.2440452285969508,
+      "ops": 5400,
+      "quantile": 1,
+      "survival_diff_mean": -0.37702913812707267
+     },
+     {
+      "feature_mean": 0.9180464279443504,
+      "ops": 5399,
+      "quantile": 2,
+      "survival_diff_mean": -0.11344425613564149
+     },
+     {
+      "feature_mean": 2.263766098688132,
+      "ops": 5399,
+      "quantile": 3,
+      "survival_diff_mean": 0.08393783151344662
+     },
+     {
+      "feature_mean": 3.6940976422691136,
+      "ops": 5399,
+      "quantile": 4,
+      "survival_diff_mean": 0.29765194205606943
+     },
+     {
+      "feature_mean": 6.517765299754594,
+      "ops": 5400,
+      "quantile": 5,
+      "survival_diff_mean": 0.5575522997645582
+     }
+    ]
+   },
+   "surv_L1": {
+    "ci95": [
+     -0.05672129028349889,
+     -0.04375607988190436
+    ],
+    "estimate": -0.050192696988979574,
+    "n_clusters": 7885,
+    "n_ops": 26997
+   },
+   "surv_L2": {
+    "ci95": [
+     -0.0007078543006139862,
+     0.008996391169705808
+    ],
+    "estimate": 0.004023493423088183,
+    "n_clusters": 7885,
+    "n_ops": 26997
+   },
+   "surv_SC": {
+    "ci95": [
+     0.09603941945766693,
+     0.1097819569217605
+    ],
+    "estimate": 0.10289955074525309,
+    "n_clusters": 7885,
+    "n_ops": 26997
+   }
+  },
+  "tweets_short": {
+   "mb_keep_share": {
+    "ci95": [
+     0.07130403288135632,
+     0.08169739872037611
+    ],
+    "estimate": 0.07645273140253768,
+    "n_clusters": 7912,
+    "n_ops": 15772,
+    "spearman_op_level": 0.15757025998456026,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.26797400033949303,
+      "ops": 3139,
+      "quantile": 1,
+      "survival_diff_mean": -0.09202785993165095
+     },
+     {
+      "feature_mean": -0.06578857303377371,
+      "ops": 3170,
+      "quantile": 2,
+      "survival_diff_mean": -0.031040660618736327
+     },
+     {
+      "feature_mean": 0.024315592319467803,
+      "ops": 3154,
+      "quantile": 3,
+      "survival_diff_mean": 0.018581577365940828
+     },
+     {
+      "feature_mean": 0.1721347028921427,
+      "ops": 3154,
+      "quantile": 4,
+      "survival_diff_mean": 0.08449792648219483
+     },
+     {
+      "feature_mean": 0.5395177157245261,
+      "ops": 3155,
+      "quantile": 5,
+      "survival_diff_mean": 0.10015962686723386
+     }
+    ]
+   },
+   "mb_log_freq": {
+    "ci95": [
+     -4.432709500495464,
+     -4.293759413946826
+    ],
+    "estimate": -4.364110903803769,
+    "n_clusters": 8438,
+    "n_ops": 19991,
+    "spearman_op_level": -0.09344429282692916,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -10.418022777574919,
+      "ops": 3998,
+      "quantile": 1,
+      "survival_diff_mean": 0.0557252121315403
+     },
+     {
+      "feature_mean": -7.471405554565612,
+      "ops": 3998,
+      "quantile": 2,
+      "survival_diff_mean": 0.0263791430420701
+     },
+     {
+      "feature_mean": -4.762326134088142,
+      "ops": 3999,
+      "quantile": 3,
+      "survival_diff_mean": 0.03718679069060782
+     },
+     {
+      "feature_mean": -1.899151042004249,
+      "ops": 3997,
+      "quantile": 4,
+      "survival_diff_mean": 0.032628735343271244
+     },
+     {
+      "feature_mean": 1.5992077692376387,
+      "ops": 3999,
+      "quantile": 5,
+      "survival_diff_mean": -0.09291572532382734
+     }
+    ]
+   },
+   "score_L1": {
+    "ci95": [
+     4.505028623321101,
+     4.640809521106911
+    ],
+    "estimate": 4.5739165653877665,
+    "n_clusters": 8438,
+    "n_ops": 19991,
+    "spearman_op_level": -0.05336659184300297,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.7084927128734602,
+      "ops": 3998,
+      "quantile": 1,
+      "survival_diff_mean": 0.0016641423719962987
+     },
+     {
+      "feature_mean": 2.2712600221590478,
+      "ops": 3998,
+      "quantile": 2,
+      "survival_diff_mean": -0.06965107956869317
+     },
+     {
+      "feature_mean": 4.088652777293919,
+      "ops": 3999,
+      "quantile": 3,
+      "survival_diff_mean": -0.08547187163091138
+     },
+     {
+      "feature_mean": 6.269495863528151,
+      "ops": 3997,
+      "quantile": 4,
+      "survival_diff_mean": -0.06485752627546472
+     },
+     {
+      "feature_mean": 10.967972478050331,
+      "ops": 3999,
+      "quantile": 5,
+      "survival_diff_mean": -0.058608246334957426
+     }
+    ]
+   },
+   "score_L2": {
+    "ci95": [
+     0.09106222760336738,
+     0.10015263749439753
+    ],
+    "estimate": 0.09557484718704169,
+    "n_clusters": 8438,
+    "n_ops": 19991,
+    "spearman_op_level": 0.4546003290434235,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.3030542268668868,
+      "ops": 3998,
+      "quantile": 1,
+      "survival_diff_mean": -0.28052366699042974
+     },
+     {
+      "feature_mean": -0.01268365350647128,
+      "ops": 3998,
+      "quantile": 2,
+      "survival_diff_mean": -0.05813779628186832
+     },
+     {
+      "feature_mean": 0.06809012849424544,
+      "ops": 3998,
+      "quantile": 3,
+      "survival_diff_mean": -0.0093148781415709
+     },
+     {
+      "feature_mean": 0.22987369069541172,
+      "ops": 3998,
+      "quantile": 4,
+      "survival_diff_mean": 0.07120553871576442
+     },
+     {
+      "feature_mean": 0.5270499111804452,
+      "ops": 3999,
+      "quantile": 5,
+      "survival_diff_mean": 0.33566889890970913
+     }
+    ]
+   },
+   "score_SC": {
+    "ci95": [
+     2.6108117023814166,
+     2.7055071394251327
+    ],
+    "estimate": 2.657732416880465,
+    "n_clusters": 8438,
+    "n_ops": 19991,
+    "spearman_op_level": 0.593952861960621,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -1.0861134504717616,
+      "ops": 3998,
+      "quantile": 1,
+      "survival_diff_mean": -0.358858547377807
+     },
+     {
+      "feature_mean": 1.1155007205325458,
+      "ops": 3998,
+      "quantile": 2,
+      "survival_diff_mean": -0.09745281884476481
+     },
+     {
+      "feature_mean": 2.468187536708916,
+      "ops": 3999,
+      "quantile": 3,
+      "survival_diff_mean": 0.09791606453974445
+     },
+     {
+      "feature_mean": 3.9346187653430356,
+      "ops": 3997,
+      "quantile": 4,
+      "survival_diff_mean": 0.2908887760991913
+     },
+     {
+      "feature_mean": 6.793413754858424,
+      "ops": 3999,
+      "quantile": 5,
+      "survival_diff_mean": 0.5440123781084022
+     }
+    ]
+   },
+   "surv_L1": {
+    "ci95": [
+     -0.05447315664293038,
+     -0.04103640693096708
+    ],
+    "estimate": -0.048017272176914226,
+    "n_clusters": 8438,
+    "n_ops": 19991
+   },
+   "surv_L2": {
+    "ci95": [
+     0.00895460196594792,
+     0.020074828929746887
+    ],
+    "estimate": 0.014571285084405005,
+    "n_clusters": 8438,
+    "n_ops": 19991
+   },
+   "surv_SC": {
+    "ci95": [
+     0.10288834941154892,
+     0.11814435640486605
+    ],
+    "estimate": 0.11019037038197604,
+    "n_clusters": 8438,
+    "n_ops": 19991
+   }
+  }
+ }
+}

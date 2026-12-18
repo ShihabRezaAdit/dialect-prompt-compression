@@ -1,0 +1,13 @@
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Text & Compressor & score difference, AAE $-$ SAE & $r_s$ & zero survival difference \\
+\midrule
+Rendered AAE (SQuAD) & LLMLingua & +4.02 [+3.94, +4.09] & 0.00 & 71.3\% \\
+ & LLMLingua-2 & \textminus{}0.07 [\textminus{}0.07, \textminus{}0.07] & 0.56 & 82.8\% \\
+ & Selective Context & +2.86 [+2.81, +2.90] & 0.45 & 69.1\% \\
+\addlinespace
+Natural AAE (tweets) & LLMLingua & +4.28 [+4.24, +4.33] & \textminus{}0.04 & 48.8\% \\
+ & LLMLingua-2 & +0.09 [+0.09, +0.09] & 0.52 & 54.0\% \\
+ & Selective Context & +2.54 [+2.51, +2.57] & 0.63 & 41.3\% \\
+\bottomrule
+\end{tabular}

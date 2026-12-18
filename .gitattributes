@@ -1,0 +1,5 @@
+# Keep Unix line endings so scripts run on the cluster
+* text=auto eol=lf
+*.xlsx binary
+# Per-item data: stored byte for byte, so the SHA-256 in results/per_item/manifest.json holds
+results/per_item/** -text

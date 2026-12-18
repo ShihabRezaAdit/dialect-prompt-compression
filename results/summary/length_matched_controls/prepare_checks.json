@@ -1,0 +1,38 @@
+{
+ "redial|RL1": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 2956,
+  "without_reference": 0
+ },
+ "redial|RL1W": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 2956,
+  "without_reference": 0
+ },
+ "redial|RSC": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 2956,
+  "without_reference": 0
+ },
+ "squad|RL1": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 4109,
+  "without_reference": 0
+ },
+ "squad|RL1W": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 4109,
+  "without_reference": 0
+ },
+ "squad|RSC": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 4109,
+  "without_reference": 0
+ }
+}

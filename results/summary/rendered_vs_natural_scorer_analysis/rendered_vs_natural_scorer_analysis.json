@@ -1,0 +1,395 @@
+{
+ "config_sha256": "9738764fcf201b6ab3205982414cf4ef1e0128b25e134e16eb2fd0524f88f541",
+ "coverage_rendered": {
+  "L1": {
+   "expected": 17165,
+   "failed": 0,
+   "texts": 17165
+  },
+  "L2": {
+   "expected": 17165,
+   "failed": 0,
+   "texts": 17165
+  },
+  "SC": {
+   "expected": 17165,
+   "failed": 0,
+   "texts": 17165
+  }
+ },
+ "determinism_check_sae": {
+  "L1": {
+   "checked": 200,
+   "max_abs_difference": 0.0,
+   "texts_not_comparable": 0,
+   "words": 3621,
+   "words_differing": 0
+  },
+  "L2": {
+   "checked": 200,
+   "max_abs_difference": 0.0,
+   "texts_not_comparable": 0,
+   "words": 3618,
+   "words_differing": 0
+  },
+  "SC": {
+   "checked": 200,
+   "max_abs_difference": 0.0,
+   "texts_not_comparable": 0,
+   "words": 3621,
+   "words_differing": 0
+  }
+ },
+ "rate": 0.5,
+ "results": {
+  "tweets_natural": {
+   "mb_keep_share": {
+    "n_clusters": 0
+   },
+   "mb_log_freq": {
+    "n_clusters": 0
+   },
+   "score_L1": {
+    "ci95": [
+     4.240583425099059,
+     4.340526267940988
+    ],
+    "estimate": 4.291661531766654,
+    "n_clusters": 14980,
+    "n_ops": 43751,
+    "share_survival_diff_zero": 0.485588900825124,
+    "spearman_op_level": -0.0401251738756097,
+    "spearman_tie_averaged": -0.04245810255677343,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.8097318227343974,
+      "ops": 8750,
+      "quantile": 1,
+      "survival_diff_mean": -0.014815006541382136
+     },
+     {
+      "feature_mean": 1.9433443465072247,
+      "ops": 8750,
+      "quantile": 2,
+      "survival_diff_mean": -0.07026907739852517
+     },
+     {
+      "feature_mean": 3.6974290596006143,
+      "ops": 8751,
+      "quantile": 3,
+      "survival_diff_mean": -0.08712065103141858
+     },
+     {
+      "feature_mean": 5.8250146580438695,
+      "ops": 8749,
+      "quantile": 4,
+      "survival_diff_mean": -0.07361479190489231
+     },
+     {
+      "feature_mean": 10.512580941354786,
+      "ops": 8751,
+      "quantile": 5,
+      "survival_diff_mean": -0.054336561136456275
+     }
+    ]
+   },
+   "score_L2": {
+    "ci95": [
+     0.08850362500610498,
+     0.09479725777769497
+    ],
+    "estimate": 0.09176706470666197,
+    "n_clusters": 14980,
+    "n_ops": 43751,
+    "share_survival_diff_zero": 0.5385248337180865,
+    "spearman_op_level": 0.4794843213805901,
+    "spearman_tie_averaged": 0.5225100237167296,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.2851909016752592,
+      "ops": 8750,
+      "quantile": 1,
+      "survival_diff_mean": -0.30303279561708135
+     },
+     {
+      "feature_mean": -0.012667580812568786,
+      "ops": 8750,
+      "quantile": 2,
+      "survival_diff_mean": -0.058063817379505056
+     },
+     {
+      "feature_mean": 0.06222812181512639,
+      "ops": 8750,
+      "quantile": 3,
+      "survival_diff_mean": -0.011701332968372755
+     },
+     {
+      "feature_mean": 0.21481625515033825,
+      "ops": 8750,
+      "quantile": 4,
+      "survival_diff_mean": 0.06880490416334772
+     },
+     {
+      "feature_mean": 0.5082776721258193,
+      "ops": 8751,
+      "quantile": 5,
+      "survival_diff_mean": 0.3408512148550221
+     }
+    ]
+   },
+   "score_SC": {
+    "ci95": [
+     2.528251375831889,
+     2.59183277500961
+    ],
+    "estimate": 2.559781767604338,
+    "n_clusters": 14980,
+    "n_ops": 43751,
+    "share_survival_diff_zero": 0.41125917121894356,
+    "spearman_op_level": 0.6032643122471484,
+    "spearman_tie_averaged": 0.626045970172018,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -1.1589793362127223,
+      "ops": 8750,
+      "quantile": 1,
+      "survival_diff_mean": -0.36732014106079297
+     },
+     {
+      "feature_mean": 1.0171908944835908,
+      "ops": 8750,
+      "quantile": 2,
+      "survival_diff_mean": -0.10115685197008505
+     },
+     {
+      "feature_mean": 2.366069211012486,
+      "ops": 8751,
+      "quantile": 3,
+      "survival_diff_mean": 0.08958094785759467
+     },
+     {
+      "feature_mean": 3.8148053485436026,
+      "ops": 8749,
+      "quantile": 4,
+      "survival_diff_mean": 0.2971986552767652
+     },
+     {
+      "feature_mean": 6.661755274709699,
+      "ops": 8751,
+      "quantile": 5,
+      "survival_diff_mean": 0.553516221970821
+     }
+    ]
+   },
+   "surv_L1": {
+    "ci95": [
+     -0.05503525721979659,
+     -0.04514801964762909
+    ],
+    "estimate": -0.050058163649705514,
+    "n_clusters": 14980,
+    "n_ops": 43751
+   },
+   "surv_L2": {
+    "ci95": [
+     0.0066699244813250265,
+     0.014626481276142956
+    ],
+    "estimate": 0.010697584566789589,
+    "n_clusters": 14980,
+    "n_ops": 43751
+   },
+   "surv_SC": {
+    "ci95": [
+     0.1039489114927404,
+     0.11466874466268845
+    ],
+    "estimate": 0.10937661491151836,
+    "n_clusters": 14980,
+    "n_ops": 43751
+   }
+  },
+  "tweets_rendered": {
+   "mb_keep_share": {
+    "n_clusters": 0
+   },
+   "mb_log_freq": {
+    "n_clusters": 0
+   },
+   "score_L1": {
+    "ci95": [
+     4.707411421416469,
+     4.790738060204647
+    ],
+    "estimate": 4.748291911218294,
+    "n_clusters": 14980,
+    "n_ops": 37607,
+    "share_survival_diff_zero": 0.5720477570665036,
+    "spearman_op_level": -0.12574473854481766,
+    "spearman_tie_averaged": -0.14021356453018038,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.015758438852991698,
+      "ops": 7522,
+      "quantile": 1,
+      "survival_diff_mean": 0.06451326342821094
+     },
+     {
+      "feature_mean": 2.444716533326677,
+      "ops": 7521,
+      "quantile": 2,
+      "survival_diff_mean": 0.028061586288550783
+     },
+     {
+      "feature_mean": 4.127050852093534,
+      "ops": 7521,
+      "quantile": 3,
+      "survival_diff_mean": 0.022265751134917466
+     },
+     {
+      "feature_mean": 5.978149510205126,
+      "ops": 7332,
+      "quantile": 4,
+      "survival_diff_mean": -0.043867716208141734
+     },
+     {
+      "feature_mean": 9.760154422131087,
+      "ops": 7711,
+      "quantile": 5,
+      "survival_diff_mean": -0.11974771147381703
+     }
+    ]
+   },
+   "score_L2": {
+    "ci95": [
+     0.02045773879425152,
+     0.027176523840202596
+    ],
+    "estimate": 0.0238816646541527,
+    "n_clusters": 14980,
+    "n_ops": 37607,
+    "share_survival_diff_zero": 0.641210412955035,
+    "spearman_op_level": 0.4999524536382507,
+    "spearman_tie_averaged": 0.5845249323673491,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.3517033845394998,
+      "ops": 7522,
+      "quantile": 1,
+      "survival_diff_mean": -0.4268271799546726
+     },
+     {
+      "feature_mean": -0.06607910612073777,
+      "ops": 7521,
+      "quantile": 2,
+      "survival_diff_mean": -0.09536068382944189
+     },
+     {
+      "feature_mean": 0.004485699398466728,
+      "ops": 7521,
+      "quantile": 3,
+      "survival_diff_mean": -0.011224444571074008
+     },
+     {
+      "feature_mean": 0.10654489685192797,
+      "ops": 7521,
+      "quantile": 4,
+      "survival_diff_mean": 0.028198821078757257
+     },
+     {
+      "feature_mean": 0.4471671826464099,
+      "ops": 7522,
+      "quantile": 5,
+      "survival_diff_mean": 0.3272963328733071
+     }
+    ]
+   },
+   "score_SC": {
+    "ci95": [
+     2.6870956027406447,
+     2.7518855140522827
+    ],
+    "estimate": 2.7203866236475824,
+    "n_clusters": 14980,
+    "n_ops": 37607,
+    "share_survival_diff_zero": 0.5379583588161778,
+    "spearman_op_level": 0.5469467892179989,
+    "spearman_tie_averaged": 0.5966632657138511,
+    "survival_by_quantile": [
+     {
+      "feature_mean": -0.9534865373429491,
+      "ops": 7522,
+      "quantile": 1,
+      "survival_diff_mean": -0.3317945138704245
+     },
+     {
+      "feature_mean": 1.1321563228478033,
+      "ops": 7521,
+      "quantile": 2,
+      "survival_diff_mean": -0.02923686693132246
+     },
+     {
+      "feature_mean": 2.3940832458808146,
+      "ops": 7521,
+      "quantile": 3,
+      "survival_diff_mean": 0.15450088957268854
+     },
+     {
+      "feature_mean": 3.769237631158873,
+      "ops": 7521,
+      "quantile": 4,
+      "survival_diff_mean": 0.34216013090517416
+     },
+     {
+      "feature_mean": 6.678585245842267,
+      "ops": 7522,
+      "quantile": 5,
+      "survival_diff_mean": 0.5434009445309631
+     }
+    ]
+   },
+   "surv_L1": {
+    "ci95": [
+     -0.0003176973804484505,
+     0.01049849871359617
+    ],
+    "estimate": 0.005025394189583698,
+    "n_clusters": 14980,
+    "n_ops": 37607
+   },
+   "surv_L2": {
+    "ci95": [
+     -0.045015938367700514,
+     -0.03578478178034878
+    ],
+    "estimate": -0.04045853702568538,
+    "n_clusters": 14980,
+    "n_ops": 37607
+   },
+   "surv_SC": {
+    "ci95": [
+     0.14472101937584247,
+     0.15647344668255295
+    ],
+    "estimate": 0.15046457365869031,
+    "n_clusters": 14980,
+    "n_ops": 37607
+   }
+  }
+ },
+ "tweets": 14980,
+ "rendered_vs_natural_cell_sizes": {
+  "L1|0.33": 14980,
+  "L1|0.5": 14980,
+  "L1|0.75": 14980,
+  "L2|0.33": 14980,
+  "L2|0.5": 14980,
+  "L2|0.75": 14980,
+  "R|0.33": 14980,
+  "R|0.5": 14980,
+  "R|0.75": 14980,
+  "SC|0.33": 14980,
+  "SC|0.5": 14980,
+  "SC|0.75": 14980
+ }
+}

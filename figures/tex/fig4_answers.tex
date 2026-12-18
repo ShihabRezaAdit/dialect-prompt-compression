@@ -1,0 +1,41 @@
+% Figure 'fig4_answers' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[font=\figfont]
+  \begin{axis}[paper,name=a,at={(0pt,0pt)},width=72pt,height=90pt,xmin=-0.55,xmax=3.55,xtick={0,1,2,3},xticklabels={Llama,Qwen,Mistral,Gemma},xticklabel style={rotate=30,anchor=north east,inner sep=1pt},xmajorgrids=false,ymin=-1,ymax=10.5,ytick={0,2,4,6,8,10},ylabel={$\Delta_{\text{flip}}$ (pp)},ylabel style={},title={(a) Flip difference},title style={draw=none,fill=none}]
+    % >>> GENERATED FIGURE answers-0 (reproduce/make_figures.py)
+    \addplot+[pL1,ci] coordinates {(-0.27,1.283) += (0,0.614) -= (0,0.595) (0.73,1.82) += (0,0.621) -= (0,0.629) (1.73,2.061) += (0,0.63) -= (0,0.651) (2.73,2.146) += (0,0.548) -= (0,0.565)};
+    \addplot+[pL2,ci] coordinates {(-0.09,2.167) += (0,0.795) -= (0,0.843) (0.91,3.713) += (0,0.84) -= (0,0.85) (1.91,4.586) += (0,0.812) -= (0,0.867) (2.91,5.301) += (0,0.797) -= (0,0.751)};
+    \addplot+[pSC,ci] coordinates {(0.09,7.867) += (0,0.989) -= (0,1.021) (1.09,8.698) += (0,0.944) -= (0,0.962) (2.09,8.603) += (0,1.014) -= (0,1.004) (3.09,8.698) += (0,0.961) -= (0,0.951)};
+    \addplot+[pR,ci] coordinates {(0.27,0.799) += (0,1.039) -= (0,1.039) (1.27,0.957) += (0,1.048) -= (0,1.009) (2.27,1.925) += (0,0.984) -= (0,1.005) (3.27,2.377) += (0,1.008) -= (0,0.941)};
+    
+% <<< END GENERATED FIGURE answers-0
+  \end{axis}
+  \begin{axis}[paper,name=b,at={(108pt,0pt)},width=72pt,height=90pt,xmin=-0.55,xmax=3.55,xtick={0,1,2,3},xticklabels={Llama,Qwen,Mistral,Gemma},xticklabel style={rotate=30,anchor=north east,inner sep=1pt},xmajorgrids=false,ymin=-5,ymax=6.5,ytick={-4,-2,0,2,4,6},ylabel={$\Delta_{\text{gap}}$ (F1)},ylabel style={},title={(b) Gap change},title style={draw=none,fill=none}]
+    % >>> GENERATED FIGURE answers-1 (reproduce/make_figures.py)
+    \addplot+[pL1,ci] coordinates {(2.73,-1.451) += (0,0.802) -= (0,0.795)};
+    \addplot+[pL1h,ci] coordinates {(-0.27,0.722) += (0,0.756) -= (0,0.764) (0.73,-0.487) += (0,0.787) -= (0,0.828) (1.73,-0.603) += (0,0.766) -= (0,0.783)};
+    \addplot+[pL2,ci] coordinates {(0.91,-1.686) += (0,0.692) -= (0,0.731) (2.91,-3.201) += (0,0.675) -= (0,0.727)};
+    \addplot+[pL2h,ci] coordinates {(-0.09,-0.721) += (0,0.702) -= (0,0.722) (1.91,0.148) += (0,0.708) -= (0,0.758)};
+    \addplot+[pSC,ci] coordinates {(0.09,4.69) += (0,0.908) -= (0,0.946) (1.09,4.779) += (0,0.897) -= (0,0.916) (2.09,3.76) += (0,0.869) -= (0,0.89) (3.09,2.608) += (0,0.851) -= (0,0.887)};
+    \addplot+[pR,ci] coordinates {(0.27,-0.905) += (0,1.143) -= (0,1.158) (1.27,-1.146) += (0,1.135) -= (0,1.197) (2.27,-0.959) += (0,1.061) -= (0,1.104) (3.27,-3.349) += (0,1.138) -= (0,1.189)};
+    
+% <<< END GENERATED FIGURE answers-1
+  \end{axis}
+  \begin{axis}[paper,name=c,at={(229pt,0pt)},width=72pt,height=90pt,xmin=-0.55,xmax=3.55,xtick={0,1,2,3},xticklabels={Llama,Qwen,Mistral,Gemma},xticklabel style={rotate=30,anchor=north east,inner sep=1pt},xmajorgrids=false,ymin=-5,ymax=7.5,ytick={-4,-2,0,2,4,6},ylabel={$\Delta_{\text{flip}}$ (pp)},ylabel style={},title={(c) Held-out flips},title style={paneltab=cSelCon!16,draw=none,fill=none}]
+    % >>> GENERATED FIGURE answers-2 (reproduce/make_figures.py)
+    \addplot+[pSC,ci] coordinates {(-0.13,4.617) += (0,1.636) -= (0,1.624) (0.87,5.192) += (0,1.547) -= (0,1.607) (1.87,4.041) += (0,1.522) -= (0,1.567) (2.87,4.817) += (0,1.482) -= (0,1.562)};
+    \addplot+[pTri,ci] coordinates {(0.13,-2.928) += (0,0.959) -= (0,0.964) (1.13,-2.815) += (0,0.94) -= (0,0.909) (2.13,-2.94) += (0,0.926) -= (0,0.9) (3.13,-2.577) += (0,0.898) -= (0,0.902)};
+    
+% <<< END GENERATED FIGURE answers-2
+  \end{axis}
+  \begin{axis}[paper,name=d,at={(337pt,0pt)},width=72pt,height=90pt,xmin=-0.55,xmax=3.55,xtick={0,1,2,3},xticklabels={Llama,Qwen,Mistral,Gemma},xticklabel style={rotate=30,anchor=north east,inner sep=1pt},xmajorgrids=false,ymin=-5,ymax=7.5,ytick={-4,-2,0,2,4,6},ylabel={$\Delta_{\text{gap}}$ (F1)},ylabel style={},title={(d) Held-out gap},title style={paneltab=cSelCon!16,draw=none,fill=none}]
+    % >>> GENERATED FIGURE answers-3 (reproduce/make_figures.py)
+    \addplot+[pSC,ci] coordinates {(-0.13,3.693) += (0,1.427) -= (0,1.417) (0.87,4.197) += (0,1.466) -= (0,1.405) (1.87,3.339) += (0,1.276) -= (0,1.311) (2.87,4.143) += (0,1.298) -= (0,1.344)};
+    \addplot+[pTri,ci] coordinates {(0.13,-3.743) += (0,0.821) -= (0,0.832) (1.13,-3.808) += (0,0.819) -= (0,0.824) (2.13,-2.664) += (0,0.728) -= (0,0.711) (3.13,-3.58) += (0,0.777) -= (0,0.754)};
+    
+% <<< END GENERATED FIGURE answers-3
+  \end{axis}
+  \draw[black,line width=0.5pt,dashed] ($(b.north east)!0.5!(c.north west)+(-3pt,12pt)$) -- ($(b.south east)!0.5!(c.south west)+(-3pt,-26pt)$);
+  \node[legendbox,draw=none,fill=none,anchor=south,align=center] at ($(current bounding box.north)+(0,3pt)$) {\mkLingua\,LLMLingua\ \ \mkLinguaTwo\,LLMLingua-2\ \ \mkSelCon\,Selective Context\ \ \mkRandom\,Random\ \ \mkHollow\ not significant after Holm (a, b)\\[1pt] (c, d) held-out passages: \mkSelCon\ Sel.\ Context $-$ own-length random\ \ \mkTri\ words chosen on SAE $-$ on AAE};
+  \draw[figframe] ($(current bounding box.south west)+(-4pt,-4pt)$) rectangle ($(current bounding box.north east)+(4pt,4pt)$);
+\end{tikzpicture}%

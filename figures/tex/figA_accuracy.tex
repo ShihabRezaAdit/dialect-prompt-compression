@@ -1,0 +1,66 @@
+% Figure 'figA_accuracy' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[font=\figfont]
+  \begin{axis}[paper,name=ac0,at={(0pt,0pt)},width=96pt,height=96pt,ymin=0,ymax=95,ytick={0,20,40,60,80},xmin=-0.6,xmax=4.6,xtick={0,1,2,3,4},xticklabels={None,LLMLingua,LLMLingua-2,Sel.\ Context,Random},xticklabel style={rotate=40,anchor=north east,inner sep=1pt},xmajorgrids=false,extra y ticks={},title={Llama-3.1-8B},title style={draw=none,fill=none},ylabel={F1 (0--100), $\rho=0.50$},ylabel style={}]
+    % >>> GENERATED FIGURE app-accuracy-0 (reproduce/make_figures.py)
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cInkTwo,forget plot] coordinates {(0,85.84)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cInkTwo!30,postaction={pattern=north east lines,pattern color=cInkTwo},forget plot] coordinates {(0,83.019)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLingua,forget plot] coordinates {(1,29.924)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLingua!30,postaction={pattern=north east lines,pattern color=cLingua},forget plot] coordinates {(1,26.354)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo,forget plot] coordinates {(2,75.105)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo!30,postaction={pattern=north east lines,pattern color=cLinguaTwo},forget plot] coordinates {(2,73.002)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cSelCon,forget plot] coordinates {(3,64.498)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cSelCon!30,postaction={pattern=north east lines,pattern color=cSelCon},forget plot] coordinates {(3,56.993)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cRandom,forget plot] coordinates {(4,44.707)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cRandom!30,postaction={pattern=north east lines,pattern color=cRandom},forget plot] coordinates {(4,42.844)};
+    
+% <<< END GENERATED FIGURE app-accuracy-0
+  \end{axis}
+  \begin{axis}[paper,name=ac1,at={(106pt,0pt)},width=96pt,height=96pt,ymin=0,ymax=95,ytick={0,20,40,60,80},xmin=-0.6,xmax=4.6,xtick={0,1,2,3,4},xticklabels={None,LLMLingua,LLMLingua-2,Sel.\ Context,Random},xticklabel style={rotate=40,anchor=north east,inner sep=1pt},xmajorgrids=false,extra y ticks={},title={Qwen2.5-14B},title style={draw=none,fill=none},yticklabels={}]
+    % >>> GENERATED FIGURE app-accuracy-1 (reproduce/make_figures.py)
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cInkTwo,forget plot] coordinates {(0,85.231)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cInkTwo!30,postaction={pattern=north east lines,pattern color=cInkTwo},forget plot] coordinates {(0,80.679)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLingua,forget plot] coordinates {(1,29.692)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLingua!30,postaction={pattern=north east lines,pattern color=cLingua},forget plot] coordinates {(1,25.616)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo,forget plot] coordinates {(2,74.846)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo!30,postaction={pattern=north east lines,pattern color=cLinguaTwo},forget plot] coordinates {(2,71.972)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cSelCon,forget plot] coordinates {(3,64.939)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cSelCon!30,postaction={pattern=north east lines,pattern color=cSelCon},forget plot] coordinates {(3,55.624)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cRandom,forget plot] coordinates {(4,44.534)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cRandom!30,postaction={pattern=north east lines,pattern color=cRandom},forget plot] coordinates {(4,41.198)};
+    
+% <<< END GENERATED FIGURE app-accuracy-1
+  \end{axis}
+  \begin{axis}[paper,name=ac2,at={(212pt,0pt)},width=96pt,height=96pt,ymin=0,ymax=95,ytick={0,20,40,60,80},xmin=-0.6,xmax=4.6,xtick={0,1,2,3,4},xticklabels={None,LLMLingua,LLMLingua-2,Sel.\ Context,Random},xticklabel style={rotate=40,anchor=north east,inner sep=1pt},xmajorgrids=false,extra y ticks={},title={Mistral-7B},title style={draw=none,fill=none},yticklabels={}]
+    % >>> GENERATED FIGURE app-accuracy-2 (reproduce/make_figures.py)
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cInkTwo,forget plot] coordinates {(0,72.972)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cInkTwo!30,postaction={pattern=north east lines,pattern color=cInkTwo},forget plot] coordinates {(0,68.865)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLingua,forget plot] coordinates {(1,27.216)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLingua!30,postaction={pattern=north east lines,pattern color=cLingua},forget plot] coordinates {(1,23.71)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo,forget plot] coordinates {(2,64.591)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo!30,postaction={pattern=north east lines,pattern color=cLinguaTwo},forget plot] coordinates {(2,60.342)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cSelCon,forget plot] coordinates {(3,55.515)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cSelCon!30,postaction={pattern=north east lines,pattern color=cSelCon},forget plot] coordinates {(3,47.661)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cRandom,forget plot] coordinates {(4,37.925)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cRandom!30,postaction={pattern=north east lines,pattern color=cRandom},forget plot] coordinates {(4,34.806)};
+    
+% <<< END GENERATED FIGURE app-accuracy-2
+  \end{axis}
+  \begin{axis}[paper,name=ac3,at={(318pt,0pt)},width=96pt,height=96pt,ymin=0,ymax=95,ytick={0,20,40,60,80},xmin=-0.6,xmax=4.6,xtick={0,1,2,3,4},xticklabels={None,LLMLingua,LLMLingua-2,Sel.\ Context,Random},xticklabel style={rotate=40,anchor=north east,inner sep=1pt},xmajorgrids=false,extra y ticks={},title={Gemma-2-9B},title style={draw=none,fill=none},yticklabels={}]
+    % >>> GENERATED FIGURE app-accuracy-3 (reproduce/make_figures.py)
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cInkTwo,forget plot] coordinates {(0,82.904)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cInkTwo!30,postaction={pattern=north east lines,pattern color=cInkTwo},forget plot] coordinates {(0,76.536)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLingua,forget plot] coordinates {(1,28.618)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLingua!30,postaction={pattern=north east lines,pattern color=cLingua},forget plot] coordinates {(1,23.687)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo,forget plot] coordinates {(2,73.026)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cLinguaTwo!30,postaction={pattern=north east lines,pattern color=cLinguaTwo},forget plot] coordinates {(2,69.865)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cSelCon,forget plot] coordinates {(3,60.764)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cSelCon!30,postaction={pattern=north east lines,pattern color=cSelCon},forget plot] coordinates {(3,51.809)};
+    \addplot[ybar,bar width=6.5pt,bar shift=-3.6pt,draw=black,line width=0.45pt,fill=cRandom,forget plot] coordinates {(4,43.685)};
+    \addplot[ybar,bar width=6.5pt,bar shift=3.6pt,draw=black,line width=0.45pt,fill=cRandom!30,postaction={pattern=north east lines,pattern color=cRandom},forget plot] coordinates {(4,40.717)};
+    
+% <<< END GENERATED FIGURE app-accuracy-3
+  \end{axis}
+  \node[legendbox,draw=none,fill=none,anchor=south,align=center] at ($(current bounding box.north)+(0,3pt)$) {\tikz[baseline=-0.6ex]\draw[black,line width=0.45pt,fill=cInkTwo] (0,-0.07) rectangle (0.2,0.09);\ SAE (solid)\qquad\tikz[baseline=-0.6ex]\draw[black,line width=0.45pt,fill=cInkTwo!30,postaction={pattern=north east lines,pattern color=cInkTwo}] (0,-0.07) rectangle (0.2,0.09);\ AAE (hatched)\qquad bar color = condition};
+  \draw[figframe] ($(current bounding box.south west)+(-4pt,-4pt)$) rectangle ($(current bounding box.north east)+(4pt,4pt)$);
+\end{tikzpicture}%

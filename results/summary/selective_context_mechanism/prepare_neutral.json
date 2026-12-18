@@ -1,0 +1,10 @@
+{
+ "RNSC_check": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 2042,
+  "without_reference": 0
+ },
+ "keep_rate_NSC": 0.6090982643869596,
+ "prompts_per_model": 19016
+}

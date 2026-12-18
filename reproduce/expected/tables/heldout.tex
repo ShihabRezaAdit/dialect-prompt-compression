@@ -1,0 +1,19 @@
+\begin{tabular}{@{}llllll@{}}
+\toprule
+ & \multicolumn{2}{l}{Selective Context minus own-length random} & \multicolumn{2}{l}{Words chosen on SAE minus on AAE} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & held-out & validation & held-out & validation & Holm $p$ \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Flip difference (pp)}} \\
+Llama-3.1-8B & +4.6 [+3.0, +6.3] & +6.3 [+4.7, +7.7] & \textminus{}2.9 [\textminus{}3.9, \textminus{}2.0] & \textminus{}5.4 [\textminus{}6.4, \textminus{}4.5] & \chg{$<$0.01} \\
+Qwen2.5-14B & +5.2 [+3.6, +6.7] & +5.6 [+4.1, +7.0] & \textminus{}2.8 [\textminus{}3.7, \textminus{}1.9] & \textminus{}4.5 [\textminus{}5.3, \textminus{}3.7] & \chg{$<$0.01} \\
+Mistral-7B & +4.0 [+2.5, +5.6] & +4.9 [+3.5, +6.3] & \textminus{}2.9 [\textminus{}3.8, \textminus{}2.0] & \textminus{}4.6 [\textminus{}5.5, \textminus{}3.7] & \chg{$<$0.01} \\
+Gemma-2-9B & +4.8 [+3.3, +6.3] & +5.8 [+4.3, +7.1] & \textminus{}2.6 [\textminus{}3.5, \textminus{}1.7] & \textminus{}4.4 [\textminus{}5.2, \textminus{}3.5] & \chg{$<$0.01} \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Gap change (F1 points)}} \\
+Llama-3.1-8B & +3.7 [+2.3, +5.1] & +5.7 [+4.4, +6.9] & \textminus{}3.7 [\textminus{}4.6, \textminus{}2.9] & \textminus{}5.0 [\textminus{}5.8, \textminus{}4.2] & \chg{$<$0.01} \\
+Qwen2.5-14B & +4.2 [+2.8, +5.7] & +5.7 [+4.4, +7.0] & \textminus{}3.8 [\textminus{}4.6, \textminus{}3.0] & \textminus{}4.6 [\textminus{}5.4, \textminus{}3.9] & \chg{$<$0.01} \\
+Mistral-7B & +3.3 [+2.0, +4.6] & +4.7 [+3.6, +5.9] & \textminus{}2.7 [\textminus{}3.4, \textminus{}1.9] & \textminus{}3.5 [\textminus{}4.2, \textminus{}2.7] & \chg{$<$0.01} \\
+Gemma-2-9B & +4.1 [+2.8, +5.4] & +5.7 [+4.3, +6.9] & \textminus{}3.6 [\textminus{}4.3, \textminus{}2.8] & \textminus{}4.5 [\textminus{}5.2, \textminus{}3.7] & \chg{$<$0.01} \\
+\bottomrule
+\end{tabular}

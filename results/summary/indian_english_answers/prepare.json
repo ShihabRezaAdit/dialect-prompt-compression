@@ -1,0 +1,26 @@
+{
+ "keep_checks": {
+  "R": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 2042,
+   "without_reference": 0
+  },
+  "RL1": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 2042,
+   "without_reference": 0
+  },
+  "RSC": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 2042,
+   "without_reference": 0
+  }
+ },
+ "primary": 9651,
+ "prompts_per_model": 68471,
+ "questions_with_added_sae": 457,
+ "sae_prompts_added": 914
+}

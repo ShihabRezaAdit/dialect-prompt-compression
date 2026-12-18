@@ -1,0 +1,28 @@
+% Figure 'figA_scale' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[font=\figfont]
+  \begin{axis}[paper,name=sa,at={{(0pt,0pt)}},width=160pt,height=84pt,xmin=-3.5,xmax=4.5,xtick={-3,-2,-1,0,1,2,3,4},ymin=0.3,ymax=9.5,ytick=\empty,xlabel={difference (95\% CI)},xlabel style={yshift=2pt},ymajorgrids=false,xmajorgrids,extra y ticks={},extra x ticks={0},extra x tick labels={},extra x tick style={grid=major,major grid style={black,line width=0.7pt},tick style={draw=none}},title={(a) Scale: 70B $-$ 8B, both FP8},title style={draw=none,fill=none},clip=false]
+    \fill[black!6] ({rel axis cs:0,0} |- {axis cs:0,9.3}) rectangle ({rel axis cs:1,0} |- {axis cs:0,5.3});
+    \node[font=\figfont\bfseries,anchor=east,xshift=-4pt] at ({rel axis cs:0,0} |- {axis cs:0,7.3}) {difference in $\Delta_{\text{gap}}$ (F1)};
+    \node[font=\figfont\bfseries,anchor=east,xshift=-4pt] at ({rel axis cs:0,0} |- {axis cs:0,2.5}) {difference in $\Delta_{\text{flip}}$ (pp)};
+    % >>> GENERATED FIGURE app-scale-0 (reproduce/make_figures.py)
+    \addplot+[pL1,cix] coordinates {(2.105,8.8) += (1.975,0) -= (2.092,0) (0.954,4) += (1.642,0) -= (1.704,0)};
+    \addplot+[pL2,cix] coordinates {(-1.158,7.8) += (1.959,0) -= (1.875,0) (1.305,3) += (2.091,0) -= (2.195,0)};
+    \addplot+[pSC,cix] coordinates {(-0.315,6.8) += (1.96,0) -= (1.893,0) (0.703,2) += (2.456,0) -= (2.255,0)};
+    \addplot+[pR,cix] coordinates {(-0.382,5.8) += (2.19,0) -= (2.178,0) (-0.452,1) += (2.031,0) -= (2.01,0)};
+    
+% <<< END GENERATED FIGURE app-scale-0
+  \end{axis}
+  \begin{axis}[paper,name=sb,at={{(178pt,0pt)}},width=160pt,height=84pt,xmin=-3.5,xmax=4.5,xtick={-3,-2,-1,0,1,2,3,4},ymin=0.3,ymax=9.5,ytick=\empty,xlabel={difference (95\% CI)},xlabel style={yshift=2pt},ymajorgrids=false,xmajorgrids,extra y ticks={},extra x ticks={0},extra x tick labels={},extra x tick style={grid=major,major grid style={black,line width=0.7pt},tick style={draw=none}},title={(b) Precision: 8B BF16 $-$ FP8},title style={draw=none,fill=none},clip=false]
+    \fill[black!6] ({rel axis cs:0,0} |- {axis cs:0,9.3}) rectangle ({rel axis cs:1,0} |- {axis cs:0,5.3});
+    % >>> GENERATED FIGURE app-scale-1 (reproduce/make_figures.py)
+    \addplot+[pL1,cix] coordinates {(-0.422,8.8) += (1.33,0) -= (1.405,0) (-0.301,4) += (1.091,0) -= (1.067,0)};
+    \addplot+[pL2,cix] coordinates {(-0.758,7.8) += (1.294,0) -= (1.356,0) (1.104,3) += (1.451,0) -= (1.5,0)};
+    \addplot+[pSC,cix] coordinates {(-1.068,6.8) += (1.321,0) -= (1.311,0) (-0.151,2) += (1.624,0) -= (1.524,0)};
+    \addplot+[pR,cix] coordinates {(-1.008,5.8) += (1.283,0) -= (1.287,0) (-1.054,1) += (1.264,0) -= (1.235,0)};
+    
+% <<< END GENERATED FIGURE app-scale-1
+  \end{axis}
+  \node[legendbox,draw=none,fill=none,anchor=south,align=center] at ($(current bounding box.north)+(0,3pt)$) {\mkLingua\,LLMLingua\ \ \mkLinguaTwo\,LLMLingua-2\ \ \mkSelCon\,Selective Context\ \ \mkRandom\,Random};
+  \draw[figframe] ($(current bounding box.south west)+(-4pt,-4pt)$) rectangle ($(current bounding box.north east)+(4pt,4pt)$);
+\end{tikzpicture}%

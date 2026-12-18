@@ -1,0 +1,15 @@
+{
+ "AAVE_words": {
+  "both after the cut": 0.594899436683099,
+  "chosen on AAVE": 0.6035868899612523,
+  "chosen on SAE": 0.6202435662116341
+ },
+ "RSC_check": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 3944,
+  "without_reference": 0
+ },
+ "passages": 1972,
+ "prompts_per_model": 72021
+}

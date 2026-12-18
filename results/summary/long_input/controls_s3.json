@@ -1,0 +1,20 @@
+{
+ "R": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 9864,
+  "without_reference": 0
+ },
+ "RL1": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 9864,
+  "without_reference": 0
+ },
+ "RLL": {
+  "max_abs_word_difference": 0,
+  "mismatched": 0,
+  "texts": 3288,
+  "without_reference": 0
+ }
+}

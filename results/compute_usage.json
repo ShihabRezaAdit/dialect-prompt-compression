@@ -1,0 +1,119 @@
+{
+ "source": "Slurm job accounting (sacct) of every job the study submitted with run_main.sh",
+ "units": {
+  "gpu_hours": "elapsed time times allocated GPUs, summed over jobs (NVIDIA H200)",
+  "core_hours": "elapsed time times allocated CPU cores, summed over jobs, GPU jobs included",
+  "tasks": "Slurm array tasks and single jobs"
+ },
+ "not_included": "steps run in the login-node shell (downloads, item lists, collect and analysis steps run there)",
+ "steps": [
+  {
+   "step": 6,
+   "what": "rendering",
+   "tasks": 64,
+   "gpu_hours": 0.0,
+   "core_hours": 71.9
+  },
+  {
+   "step": 7,
+   "what": "compression",
+   "tasks": 48,
+   "gpu_hours": 2.0,
+   "core_hours": 32.0
+  },
+  {
+   "step": 9,
+   "what": "compressor scores",
+   "tasks": 26,
+   "gpu_hours": 1.55,
+   "core_hours": 24.9
+  },
+  {
+   "step": 10,
+   "what": "rendered and natural AAE on the same tweets",
+   "tasks": 104,
+   "gpu_hours": 2.66,
+   "core_hours": 120.4
+  },
+  {
+   "step": 11,
+   "what": "repeatability check of the answer models",
+   "tasks": 11,
+   "gpu_hours": 0.97,
+   "core_hours": 15.6
+  },
+  {
+   "step": 14,
+   "what": "answers, rendered SQuAD",
+   "tasks": 72,
+   "gpu_hours": 5.6,
+   "core_hours": 89.5
+  },
+  {
+   "step": 15,
+   "what": "question-aware compression",
+   "tasks": 35,
+   "gpu_hours": 2.05,
+   "core_hours": 32.8
+  },
+  {
+   "step": 16,
+   "what": "marker protection and random-word protection",
+   "tasks": 123,
+   "gpu_hours": 4.03,
+   "core_hours": 64.5
+  },
+  {
+   "step": 17,
+   "what": "ReDial",
+   "tasks": 40,
+   "gpu_hours": 3.94,
+   "core_hours": 63.1
+  },
+  {
+   "step": 18,
+   "what": "model scale and precision; LLMLingua's window",
+   "tasks": 15,
+   "gpu_hours": 4.1,
+   "core_hours": 65.6
+  },
+  {
+   "step": 19,
+   "what": "held-out test",
+   "tasks": 73,
+   "gpu_hours": 1.09,
+   "core_hours": 174.2
+  },
+  {
+   "step": 20,
+   "what": "held-out test at keep rates 0.75 and 0.33; 70B model on the held-out passages",
+   "tasks": 22,
+   "gpu_hours": 1.83,
+   "core_hours": 29.3
+  },
+  {
+   "step": 21,
+   "what": "long-input test",
+   "tasks": 85,
+   "gpu_hours": 6.21,
+   "core_hours": 772.5
+  },
+  {
+   "step": 22,
+   "what": "robustness and further analyses",
+   "tasks": 187,
+   "gpu_hours": 10.25,
+   "core_hours": 292.3
+  }
+ ],
+ "total": {
+  "tasks": 905,
+  "gpu_hours": 46.28,
+  "core_hours": 1848.6,
+  "core_hours_cpu_only_jobs": 1107.6
+ },
+ "long_input": {
+  "gpu_hours": 6.21,
+  "rendering_core_hours": 656.0
+ }
+}

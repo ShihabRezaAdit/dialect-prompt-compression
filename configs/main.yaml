@@ -1,0 +1,203 @@
+study: main
+seed: 86
+
+paths:
+  data_dir: data            # shared raw downloads (SQuAD cache, REAL-AAE CSV, MeetingBank); not committed
+  runs_dir: runs            # main-study outputs: runs/rendering_audit, runs/retention, runs/mechanism; not committed
+  plan_record_dir: plan_record        # plan_record_main.md is committed here
+
+isolation:                  # optional list of locations the code must not read (empty in this release)
+  forbidden: []
+
+plan_sources:               # SHA-256 of the binding plan sources and the fixed annotation guide
+  internal_plan_tex: 70c10bda7a777fe11b92944673b41d2c0749479f5dc8e1642254f364f692a429
+  professor_proposal_tex: e24bee060c8d99de21a345c0990c2f2625ca675131a34b2361c21e917fe30b71
+  long_input_plan_md: 8fb0e3c5105d4baa2258b0a88d5d0c8ba56c155679ca3962a451cb52202f9b88      # plan_record/plan_record_long_input.md (long inputs)
+  annotation_guide_pdf: db6115222a1976e8b3fb78726e1a2c1f016bb79dded43c5ab8d2f97626d486a0
+
+data:
+  squad:
+    repo: rajpurkar/squad
+    config: plain_text
+    revision: 7b6d24c440a36b6815f21b70d25016731768db1f
+    split: validation
+    expected_paragraphs: 2067
+    expected_questions: 10570
+  real_aae:
+    url: https://anonymous.4open.science/api/repo/dialect/file/data/real_aae/real_aae.csv
+    file: real_aae/real_aae.csv
+    expected_rows: 17479
+    text_columns: [aae_text, sae_text]
+    sha256: 7dba90985790315ede8fe9d5494408ce8355d74437d5e98cea2789fafc09e5bc
+    study_positions: [201, 17479]   # 1-based positions after the seed-86 shuffle; positions 1 to 200 are set aside and not used in any analysis
+  meetingbank:                      # LLMLingua-2's training data (scorer_analysis only)
+    repo: microsoft/MeetingBank-LLMCompressed
+    revision: 9b8098be677863e6f8248085d2ba714d2b7845b7
+    file: data/train-00000-of-00001.parquet
+    expected_rows: 5169
+
+sample:
+  audit_pairs: 150                  # AAVE pairs, default_rng(86) permutation of SQuAD validation paragraphs
+  relabel_pairs: 20                 # drawn from the 150 with the same generator
+  relabel_min_days: 7
+  relabel_order_seed: 186           # display order of the re-label sheet
+
+render:
+  package: value-nlp==0.3
+  dialects:
+    A: AfricanAmericanVernacular    # confirmatory; Indian English (IndianDialect) only under indian_english
+  morphosyntax: true
+  disabled_features:                # meaning-preserving subset
+    AfricanAmericanVernacular: [clefting, negative_inversion, inverted_indirect_question,
+      superlative_before_matrix_head, double_modals, present_modals, will_would, if_would,
+      no_gender_distinction, em_subj_pronoun, she_inanimate_objects, mass_noun_plurals,
+      plural_to_singular_human, corr_conjunction_doubling, zero_degree, null_relcl,
+      possessives_for_pre, aint_be]
+    IndianDialect: [inverted_indirect_question, fronting_pobj, double_obj_order, reduced_relative,
+      present_modals, will_would, if_would, no_gender_distinction, mass_noun_plurals,
+      plural_to_singular_human, corr_conjunction_doubling, zero_degree, null_prepositions,
+      null_relcl, drop_copula_be_locative]
+  protect_quotes: true
+  max_length_ratio: 1.3             # passages only
+  array_tasks: 64
+  k_offsets:                        # set_seed(86 + k)
+    squad_passage: 0
+    squad_question: 100000
+    coqa_story: 200000
+    tweet_row: 700000               # k_text for the random control on tweets
+
+compress:
+  rates: [0.75, 0.5, 0.33]
+  confirmatory_rate: 0.5
+  compressors: [L1, L2, SC]         # R is matched to L2 on the same text and rate
+  shards: {L1: 24, L2: 8, SC: 16}   # GPU array tasks per compressor (about 116,000 texts each over three rates; kept well under the 2-hour limit)
+  models:
+    llama2: {repo: NousResearch/Llama-2-7b-hf, revision: 8efe6c9b93655b934e27bd9981e3ec13e55aee9d}
+    xlmr: {repo: microsoft/llmlingua-2-xlm-roberta-large-meetingbank, revision: ebaba9b0e874dadd3003ffcff828e4397e568089}
+    gpt2: {repo: openai-community/gpt2, revision: 607a30d783dfa663caf39e06633721c8d4cfcd7e}
+  sc_reduce_level: phrase
+  sc_max_gpt2_tokens: 1024
+
+mechanism:                          # scorer_analysis, exploratory
+  rate: 0.5
+  scorers: [L1, L2, SC]             # L1: Llama-2 surprisal; L2: LLMLingua-2 keep probability; SC: GPT-2 self-information
+  shards: {L1: 8, L2: 2, SC: 8}
+  quantiles: 5
+  tweet_length_split: median        # short and long tweets split at the median AAE word count
+
+stats:
+  bootstrap_resamples: 2000
+  bootstrap_seed: 86
+  alpha: 0.05
+  equivalence_margin_delta_s: 0.03
+  random_control_interval: 0.90     # H1c: the 90% interval of R lies inside the margin
+
+hypotheses:                         # confirmatory families, AAVE only
+  F1: {measure: delta_s, corpus: squad, rate: 0.5, cells: [L1, L2, SC], correction: holm}
+  H1a: {compressor: L1, direction: positive}
+  H1b: {compressor: L2, direction: two-sided, expected: negative}
+  H1d: {compressor: SC, direction: two-sided}
+  H1c: {compressor: R, rule: 90% interval inside +-0.03}
+  replication_real_aae: {measure: delta_s, cells: [L1, L2, SC], correction: holm, rate: 0.5}
+  F2_F4: confirmatory only if their should-have experiment is run (passage_only, question_aware)
+  H3: {cells: 12 AAVE accuracy cells (delta_gamma), rule: supported if at least 6 cells significantly widen the gap and none significantly narrows it, primary_set: questions answer-preserved in AAVE, secondary_set: all questions}
+
+priorities:
+  must: [rendering_audit AAVE rendering and 150-pair audit, retention SQuAD AAVE and REAL-AAE retention at three rates, scorer_analysis mechanism]
+  should: [passage_only accuracy and flips with four models (with marker_loss) and CoQA retention, question_aware realistic arm (right after passage_only), protection marker-protection mitigation on retention and accuracy (exploratory; method fixed in the generation plan record), redial ReDial]
+  nice: [indian_english Indian English at full scale]
+  exploratory_with_must: [rendered_vs_natural rendered versus natural AAE on the same tweets and the matched-feature check]
+
+rendered_vs_natural:                         # exploratory: rendered versus natural AAE on the same REAL-AAE tweets
+  k_offset: 900000          # rendering seed = k_offset + REAL-AAE row (disjoint from every rendering_audit seed)
+  shards: {L1: 8, L2: 4, SC: 8}   # GPU array tasks per compressor for the 17,279 rendered tweets at three rates
+  matched_min_ops: 30       # a marker type is compared only with at least this many ops in every corpus
+
+# Changes to code or settings fixed by plan_record_main.md (modules and config sections used by rendering_audit, retention, scorer_analysis and
+# rendered_vs_natural). Each entry: "module:<file>.py" or "config:<section>" -> {sha256: <new SHA-256; for a section, of its
+fixed_changes:
+  "protection:module:protection.py":          # after plan_record_protection.md, before any protection result: lexicon subsets added to the protection report
+    sha256: f81378cb1b46426a5ce13aba8c76500e4040e2e9050aa06e17b298307f3d0c20
+    decision: "Change log: protection lexicon subsets (descriptive), added before any protection result existed."
+
+# ---------------------------------------------------------------- second plan record (generation)
+generate:
+  models:
+    llama8b: {repo: meta-llama/Llama-3.1-8B-Instruct, revision: 0e9e39f249a16976918f6564b8830bc894c89659}
+    qwen14b: {repo: Qwen/Qwen2.5-14B-Instruct, revision: cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8}
+    mistral7b: {repo: mistralai/Mistral-7B-Instruct-v0.3, revision: c170c708c41dac9275d15a8fff4eca08d52bab71}
+    gemma9b: {repo: google/gemma-2-9b-it, revision: 11c9b309abf73637e4b6f9a3fa1e92e615547819}
+    llama8b_fp8: {repo: RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8, revision: 870a1177ed082c0ba5dbefd62573ab8f91803f6a}    # scale_precision
+    llama70b_fp8: {repo: RedHatAI/Meta-Llama-3.1-70B-Instruct-FP8, revision: f8d0de9953e442c2fd4da32a1d4da8afb8c9452e}  # scale_precision
+  main_models: [llama8b, qwen14b, mistral7b, gemma9b]
+  dtype: bfloat16
+  max_model_len: 4096
+  tensor_parallel_size: 1
+  temperature: 0.0
+  max_tokens: 64            # maximum new tokens per SQuAD answer
+  length_stop_max: 0.02     # checks table: answers stopped by max_tokens at most 2% per condition, else reported per cell
+  seed: 86
+  batch_invariant: true     # VLLM_BATCH_INVARIANT=1
+  batch_size: 512
+  margins: {delta_a: 0.03, delta_gamma: 0.03, delta_phi: 0.03}   # equivalence margins (plan): 3 F1 points, 3 percentage points
+  min_free_gb: 130          # download stops if less than this is free on the project
+  shards:                   # one-GPU array tasks per model and experiment; a task appends per batch and resumes
+    passage_only: {llama8b: 8, qwen14b: 12, mistral7b: 8, gemma9b: 8}
+    question_aware: {llama8b: 4, qwen14b: 6, mistral7b: 4, gemma9b: 4}
+    protection: {llama8b: 8, qwen14b: 12, mistral7b: 8, gemma9b: 8}
+    scale_precision: {llama8b_fp8: 2, llama70b_fp8: 12}
+    SETUP: {mistral7b: 1, gemma9b: 1, llama8b_fp8: 1, llama70b_fp8: 1}
+
+setup_check:                # mistral7b, gemma9b and the scale_precision models, before the generation plan record
+  models: [mistral7b, gemma9b, llama8b_fp8, llama70b_fp8]
+  train_positions: [310, 409]
+  questions_per_paragraph: 2    # first question of each paragraph: SAE passage uncompressed; second: L1 at 0.5
+  min_identical: 196
+  noise_floor_max: 0.05
+
+question_aware:
+  shards: {LL: 16}
+
+protection:                         # exploratory mitigation
+  rate: 0.5
+  compressors: [L1, L2, SC]
+  sources: [rule, lexicon]   # rule: rule-log markers (SQuAD only, upper bound); lexicon: Wu et al. Table 8 (SQuAD and tweets)
+  shards: {L1: 16, L2: 8, SC: 16}
+  trial_passages: 20         # GPU trial check before the protection plan record (plan_record_protection.md)
+
+random_protection:                        # random_protection matched-protection control
+  rate: 0.5
+  compressors: [L1, L2, SC]
+  seed: 86                   # non-marker words drawn with numpy default_rng([seed, passage position])
+  shards: {L1: 8, L2: 4, SC: 8}
+  gen_shards: {llama8b: 4, qwen14b: 6, mistral7b: 4, gemma9b: 4}
+
+redial:                          # ReDial, human-written AAVE
+  repo: fangrulin/redial
+  revision: 6f8e4b8e1880eb9b9e6be03f2464b59c505022a6
+  tasks: {math: 300, logic: 362, comprehensive: 240, algorithm: 314}   # vanilla splits, original and AAVE
+  accuracy_tasks: [math, logic]
+  logic_answer_sets:          # a logic item's set is the one containing its gold answer (fallback only)
+    labels: [necessarily true, necessarily false, neither]   # 162 of the 362 logic pairs
+    yes_no: ["yes", "no"]                                     # 100 (quoted: YAML reads bare yes/no as booleans)
+    letters: [a, b, c, d]                                     # 100
+  compressors: [L1, L2, SC]  # plus R matched to L2
+  rates: [0.75, 0.5, 0.33]
+  gen_rate: 0.5
+  instruction: "Think step by step. Then give your final answer between <answer> and </answer>."
+  max_tokens: 1024
+  models: [llama8b, qwen14b, mistral7b, gemma9b]
+  k_text_offset: 900000      # seeds R: default_rng(86 + offset + pair + 1e6 * form)
+  shards: {L1: 4, L2: 2, SC: 4}
+  gen_shards: {llama8b: 2, qwen14b: 4, mistral7b: 2, gemma9b: 2}
+
+indian_english:                          # Indian English retention
+  dialect: C
+  dialect_class: IndianDialect   # feature subset: render.disabled_features.IndianDialect
+  render_tasks: 32           # CPU array tasks for the 2,067 SQuAD validation passages (seeds as rendering_audit: k = paragraph number)
+  shards: {L1: 4, L2: 2, SC: 4}   # GPU array tasks per compressor (usable passages at the three retention keep rates)
+
+scale_precision:                         # exploratory scale and precision check
+  questions: 2000
+  models: [llama8b_fp8, llama70b_fp8]
+  reference: llama8b

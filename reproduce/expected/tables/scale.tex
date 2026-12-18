@@ -1,0 +1,17 @@
+\begin{tabular}{@{}llll@{}}
+\toprule
+Compressor & Llama-3.1-70B (FP8) & 70B $-$ 8B (both FP8) & 8B: BF16 $-$ FP8 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Flip difference (pp)}} \\
+LLMLingua & +3.5 [+2.2, +4.8] & +1.0 [\textminus{}0.7, +2.6] & \textminus{}0.3 [\textminus{}1.4, +0.8] \\
+LLMLingua-2 & +2.4 [+0.7, +4.0] & +1.3 [\textminus{}0.9, +3.4] & +1.1 [\textminus{}0.4, +2.6] \\
+Selective Context & +7.9 [+5.8, +10.0] & +0.7 [\textminus{}1.6, +3.2] & \textminus{}0.2 [\textminus{}1.7, +1.5] \\
+Random deletion & +0.1 [\textminus{}2.2, +2.2] & \textminus{}0.5 [\textminus{}2.5, +1.6] & \textminus{}1.1 [\textminus{}2.3, +0.2] \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Gap change (F1 points)}} \\
+LLMLingua & +2.8 [+1.2, +4.5] & +2.1 [+0.0, +4.1] & \textminus{}0.4 [\textminus{}1.8, +0.9] \\
+LLMLingua-2 & \textminus{}1.9 [\textminus{}3.3, \textminus{}0.5] & \textminus{}1.2 [\textminus{}3.0, +0.8] & \textminus{}0.8 [\textminus{}2.1, +0.5] \\
+Selective Context & +4.3 [+2.3, +6.2] & \textminus{}0.3 [\textminus{}2.2, +1.6] & \textminus{}1.1 [\textminus{}2.4, +0.3] \\
+Random deletion & \textminus{}2.8 [\textminus{}5.2, \textminus{}0.3] & \textminus{}0.4 [\textminus{}2.6, +1.8] & \textminus{}1.0 [\textminus{}2.3, +0.3] \\
+\bottomrule
+\end{tabular}

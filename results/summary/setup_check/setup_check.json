@@ -1,0 +1,42 @@
+{
+ "llama8b_fp8": {
+  "flips_usable": true,
+  "identical": 200,
+  "max_tokens": 64,
+  "min_identical": 196,
+  "noise_floor_max": 0.05,
+  "noise_floor_uncompressed": 0.0,
+  "passed": true,
+  "prompts": 200
+ },
+ "mistral7b": {
+  "flips_usable": true,
+  "identical": 200,
+  "max_tokens": 64,
+  "min_identical": 196,
+  "noise_floor_max": 0.05,
+  "noise_floor_uncompressed": 0.0,
+  "passed": true,
+  "prompts": 200
+ },
+ "gemma9b": {
+  "flips_usable": true,
+  "identical": 200,
+  "max_tokens": 64,
+  "min_identical": 196,
+  "noise_floor_max": 0.05,
+  "noise_floor_uncompressed": 0.0,
+  "passed": true,
+  "prompts": 200
+ },
+ "llama70b_fp8": {
+  "flips_usable": true,
+  "identical": 200,
+  "max_tokens": 64,
+  "min_identical": 196,
+  "noise_floor_max": 0.05,
+  "noise_floor_uncompressed": 0.0,
+  "passed": true,
+  "prompts": 200
+ }
+}

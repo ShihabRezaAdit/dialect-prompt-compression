@@ -1,0 +1,49 @@
+% Figure 'fig1_motivation' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[x=1cm,y=1cm,font=\figfont]
+  \path[use as bounding box] (0,0) rectangle (7.68,4.12);
+  \draw[figframe] (0.01,0.01) rectangle (7.67,4.11);
+  % column heads
+  \node[anchor=west,inner sep=0pt] at (0.86,3.83) {\stepno{1}\,\textbf{Passage}};
+  \node[anchor=west,inner sep=0pt] at (2.96,3.83) {\stepno{2}\,\textbf{After}\,\mkSelCon\,\textbf{Selective Context}};
+  \node[anchor=west,inner sep=0pt] at (6.10,3.83) {\stepno{3}\,\textbf{Answer}};
+  % the writer
+  \pic[scale=1.2] at (0.42,1.86) {person};
+  \node[font=\fontsize{6.4}{7}\selectfont\bfseries] at (0.42,1.40) {Writer};
+  % lanes: SAE on top, AAE below
+  \foreach \y/\v in {2.20/SAE,0.14/AAE}{
+    \draw[figarrow] (0.42,{\y<1?1.26:2.42}) |- (0.86,\y+0.66);
+    \draw[shadowbox,fill=white] (0.86,\y) rectangle (2.76,\y+1.36);
+    \draw[shadowbox,fill=white] (2.96,\y) rectangle (5.06,\y+1.36);
+    \draw[figarrow] (2.76,\y+0.68) -- (2.96,\y+0.68);
+    \pic[scale=1.08] at (5.52,\y+0.56) {bot};
+    \draw[figarrow] (5.06,\y+0.68) -- (5.24,\y+0.68);
+    \draw[figarrow] (5.80,\y+0.68) -- (6.02,\y+0.68);
+  }
+  \node[anchor=west,inner sep=0pt] at (0.10,3.30) {\varSAE};
+  \node[anchor=west,inner sep=0pt] at (0.10,0.38) {\varAAE};
+  % answers
+  \draw[shadowbox,fill=cOk!14] (6.02,2.50) rectangle (7.50,3.26);
+  \draw[shadowbox,fill=cBad!12] (6.02,0.44) rectangle (7.50,1.20);
+  \node[anchor=west,inner sep=0pt,text=cOk] at (6.12,2.88) {\textbf{library}};
+  \node[anchor=west,inner sep=0pt,text=cBad,align=left] at (6.12,0.82) {\textbf{after}\\\textbf{school}};
+  \node[circle,draw=black,line width=0.5pt,fill=cOk,text=white,inner sep=0pt,minimum size=3.3mm,font=\scriptsize] at (7.48,3.24) {\ding{51}};
+  \node[circle,draw=black,line width=0.5pt,fill=cBad,text=white,inner sep=0pt,minimum size=3.3mm,font=\scriptsize] at (7.48,1.18) {\ding{55}};
+  % passages
+  \node[boxtext,anchor=west] at (0.95,2.88) {Maya \textbf{usually}\\works at the\\city library after\\school.};
+  \node[boxtext,anchor=west] at (0.95,0.82) {Maya \textbf{be}\\working at the\\city library\\after school.};
+  % after compression
+  \node[boxtext,anchor=west] at (3.05,2.88) {Maya \gone{usually}\\works at \gone{the}\\city library after\\school.};
+  \node[anchor=base west,inner sep=0pt] (w1) at (3.05,0.86) {Maya};
+  \node[anchor=base west,draw=black,line width=0.4pt,inner xsep=1.2pt,inner ysep=1.3pt,fill=cAAE!25,rounded corners=1pt] (be) at ($(w1.base east)+(0.05,0)$) {\textbf{be}};
+  \node[anchor=base west,inner sep=0pt] at ($(be.base east)+(0.05,0)$) {working};
+  \node[anchor=base west,inner sep=0pt] at (3.05,0.575) {\gone{at the city library}};
+  \node[anchor=base west,inner sep=0pt] at (3.05,0.29) {after school.};
+  \node[anchor=base west,draw=black,line width=0.4pt,fill=cAAE,text=white,rounded corners=1pt,inner xsep=1.5pt,inner ysep=0.8pt,font=\fontsize{6.3}{7}\selectfont\bfseries] (mk) at (3.92,1.20) {marker kept};
+  \draw[black,line width=0.5pt] (be.north) |- (mk.west);
+  % question
+  \node[shadowbox,fill=cWarn!22,inner sep=2.6pt,anchor=west,align=left] (q) at (2.96,1.85) {\textbf{Question:} Where\\does Maya work?};
+  \draw[black,line width=0.65pt] (q.east) -- (5.52,1.85);
+  \draw[figarrow] (5.52,1.85) -- (5.52,2.47);
+  \draw[figarrow] (5.52,1.85) -- (5.52,1.21);
+\end{tikzpicture}%

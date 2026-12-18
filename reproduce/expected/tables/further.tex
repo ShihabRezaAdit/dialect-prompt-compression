@@ -1,0 +1,25 @@
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Analysis & Llama-3.1-8B & Qwen2.5-14B & Mistral-7B & Gemma-2-9B \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Flip difference (pp)}} \\
+Word choice, Selective Context & \textminus{}5.4 [\textminus{}6.4, \textminus{}4.5] & \textminus{}4.5 [\textminus{}5.3, \textminus{}3.7] & \textminus{}4.6 [\textminus{}5.5, \textminus{}3.7] & \textminus{}4.4 [\textminus{}5.2, \textminus{}3.5] \\
+Word choice, LLMLingua-2 & +0.4 [\textminus{}0.3, +1.0] & +0.4 [\textminus{}0.2, +1.0] & +0.4 [\textminus{}0.3, +1.1] & +0.5 [\textminus{}0.1, +1.2] \\
+Practical remedy, SQuAD & \textminus{}2.7 [\textminus{}3.6, \textminus{}1.8] & \textminus{}2.6 [\textminus{}3.5, \textminus{}1.7] & \textminus{}1.9 [\textminus{}2.9, \textminus{}1.0] & \textminus{}1.9 [\textminus{}2.7, \textminus{}1.0] \\
+Compressed rewrite, SQuAD & \textminus{}3.7 [\textminus{}4.6, \textminus{}2.7] & \textminus{}2.8 [\textminus{}3.7, \textminus{}1.9] & \textminus{}3.6 [\textminus{}4.5, \textminus{}2.7] & \textminus{}2.0 [\textminus{}3.0, \textminus{}1.1] \\
+Practical remedy, ReDial & \textminus{}5.7 [\textminus{}10.0, \textminus{}1.5] & +0.0 [\textminus{}4.5, +4.5] & \textminus{}0.5 [\textminus{}3.3, +2.3] & \textminus{}2.7 [\textminus{}6.5, +1.2] \\
+Content-preserving pairs (123) & +4.4 [\textminus{}1.7, +10.6] & +2.2 [\textminus{}3.2, +7.4] & +3.3 [\textminus{}2.6, +9.3] & +4.6 [\textminus{}1.1, +10.1] \\
+ReDial integrated reasoning (240) & +0.8 [\textminus{}9.6, +11.7] & +5.0 [\textminus{}3.8, +13.8] & +8.3 [\textminus{}0.4, +16.7] & +2.9 [\textminus{}5.8, +11.2] \\
+LongLLMLingua, AAE passages & +0.5 [\textminus{}0.7, +1.7] & +0.6 [\textminus{}0.6, +1.8] & +0.7 [\textminus{}0.4, +1.9] & +0.9 [\textminus{}0.2, +2.0] \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Gap change (F1 points; ReDial: accuracy points)}} \\
+Word choice, Selective Context & \textminus{}5.0 [\textminus{}5.8, \textminus{}4.2] & \textminus{}4.6 [\textminus{}5.4, \textminus{}3.9] & \textminus{}3.5 [\textminus{}4.2, \textminus{}2.7] & \textminus{}4.5 [\textminus{}5.2, \textminus{}3.7] \\
+Word choice, LLMLingua-2 & +0.4 [\textminus{}0.1, +0.9] & +0.5 [+0.0, +1.0] & +0.0 [\textminus{}0.5, +0.6] & +0.9 [+0.4, +1.4] \\
+Practical remedy, SQuAD & \textminus{}3.2 [\textminus{}4.0, \textminus{}2.4] & \textminus{}2.8 [\textminus{}3.6, \textminus{}2.1] & \textminus{}1.9 [\textminus{}2.7, \textminus{}1.1] & \textminus{}2.6 [\textminus{}3.3, \textminus{}1.9] \\
+Compressed rewrite, SQuAD & \textminus{}5.1 [\textminus{}6.0, \textminus{}4.3] & \textminus{}5.2 [\textminus{}6.0, \textminus{}4.3] & \textminus{}4.2 [\textminus{}5.0, \textminus{}3.4] & \textminus{}4.3 [\textminus{}5.1, \textminus{}3.5] \\
+Practical remedy, ReDial & \textminus{}2.1 [\textminus{}6.5, +2.1] & \textminus{}0.2 [\textminus{}4.7, +4.2] & \textminus{}0.2 [\textminus{}3.0, +2.9] & \textminus{}2.7 [\textminus{}6.5, +1.1] \\
+Content-preserving pairs (123) & +6.4 [+1.5, +11.2] & +6.4 [+1.2, +11.1] & +6.0 [+1.5, +10.4] & +4.9 [+0.2, +9.8] \\
+ReDial integrated reasoning (240) & \textminus{}2.1 [\textminus{}7.5, +2.9] & \textminus{}5.4 [\textminus{}12.1, +1.2] & \textminus{}0.8 [\textminus{}6.7, +5.0] & \textminus{}1.2 [\textminus{}6.2, +3.8] \\
+LongLLMLingua, AAE passages & +0.9 [\textminus{}0.4, +2.2] & +0.4 [\textminus{}0.9, +1.6] & +0.9 [\textminus{}0.3, +2.0] & +0.8 [\textminus{}0.3, +2.1] \\
+\bottomrule
+\end{tabular}

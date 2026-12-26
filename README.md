@@ -2,7 +2,6 @@
 
 # Dialect Markers Under Prompt Compression: Marker Survival and Answer Changes in African American English
 
-Code and results
 
 Code, configuration and result files for an anonymous submission under review.
 

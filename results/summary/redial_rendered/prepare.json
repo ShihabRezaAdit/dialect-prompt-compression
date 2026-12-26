@@ -1,0 +1,12 @@
+{
+ "pairs": 662,
+ "segments": 924,
+ "templates": {
+  "logic_labels|A": 1,
+  "logic_labels|S": 1,
+  "logic_other|A": 1,
+  "logic_other|S": 1,
+  "math|A": 1,
+  "math|S": 1
+ }
+}

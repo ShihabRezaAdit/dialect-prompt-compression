@@ -1,0 +1,23 @@
+\begin{tabular}{@{}lllllr@{}}
+\toprule
+Model & both correct & both wrong & only SAE correct & only AAE correct & share \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{LLMLingua}} \\
+Llama-3.1-8B & +1.4 [+0.6, +2.2] & +0.2 [\textminus{}0.6, +1.0] & +8.7 [+6.4, +11.0] & \textminus{}12.1 [\textminus{}16.1, \textminus{}8.0] & 30\% \\
+Qwen2.5-14B & +1.8 [+1.0, +2.6] & \textminus{}0.1 [\textminus{}0.9, +0.6] & +8.1 [+6.2, +10.0] & \textminus{}6.1 [\textminus{}10.3, \textminus{}2.4] & 44\% \\
+Mistral-7B & +2.9 [+1.9, +3.9] & +0.6 [\textminus{}0.2, +1.3] & +7.8 [+5.5, +10.2] & \textminus{}3.9 [\textminus{}7.6, \textminus{}0.3] & 29\% \\
+Gemma-2-9B & +2.3 [+1.4, +3.1] & +0.9 [+0.2, +1.6] & +6.5 [+4.5, +8.4] & \textminus{}9.0 [\textminus{}14.5, \textminus{}3.7] & 31\% \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{LLMLingua-2}} \\
+Llama-3.1-8B & +0.4 [\textminus{}0.7, +1.4] & +0.9 [\textminus{}0.4, +2.2] & +29.2 [+25.7, +32.7] & \textminus{}30.7 [\textminus{}37.0, \textminus{}24.4] & 79\% \\
+Qwen2.5-14B & +1.3 [+0.2, +2.3] & +0.8 [\textminus{}0.2, +2.0] & +30.1 [+26.9, +33.4] & \textminus{}30.3 [\textminus{}36.9, \textminus{}23.8] & 74\% \\
+Mistral-7B & +3.6 [+2.4, +4.9] & +1.5 [+0.4, +2.6] & +36.3 [+32.3, +40.4] & \textminus{}26.7 [\textminus{}32.5, \textminus{}20.7] & 52\% \\
+Gemma-2-9B & +1.8 [+0.7, +2.9] & +2.5 [+1.5, +3.4] & +30.6 [+27.7, +33.9] & \textminus{}24.9 [\textminus{}33.2, \textminus{}17.1] & 67\% \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Selective Context}} \\
+Llama-3.1-8B & +8.5 [+7.2, +9.9] & +5.1 [+3.7, +6.5] & +22.1 [+18.6, +25.7] & \textminus{}20.5 [\textminus{}26.8, \textminus{}13.7] & 18\% \\
+Qwen2.5-14B & +9.7 [+8.5, +11.0] & +2.5 [+1.1, +3.8] & +25.3 [+22.0, +28.7] & \textminus{}22.8 [\textminus{}29.2, \textminus{}16.4] & 27\% \\
+Mistral-7B & +10.2 [+8.6, +11.7] & +4.7 [+3.4, +6.0] & +31.7 [+27.9, +35.5] & \textminus{}20.4 [\textminus{}26.0, \textminus{}14.9] & 26\% \\
+Gemma-2-9B & +8.8 [+7.5, +10.2] & +4.7 [+3.4, +6.0] & +22.8 [+19.9, +25.8] & \textminus{}22.2 [\textminus{}30.3, \textminus{}14.5] & 30\% \\
+\bottomrule
+\end{tabular}

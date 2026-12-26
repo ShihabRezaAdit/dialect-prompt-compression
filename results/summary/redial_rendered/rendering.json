@@ -1,0 +1,16 @@
+{
+ "pairs": 662,
+ "sc_jobs": 872,
+ "segments": 924,
+ "unusable_pairs": {
+  "length": 4,
+  "rendering": 4,
+  "symbol": 21
+ },
+ "unusable_segments": {
+  "length": 4,
+  "rendering": 4,
+  "symbol": 22
+ },
+ "usable": 633
+}

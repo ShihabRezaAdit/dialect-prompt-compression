@@ -1,0 +1,222 @@
+[
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_000.csv",
+  "rows": 13104,
+  "sha256": "734a3273a61fcecb68eae468a0ec887e081fe35a3c31e6b068151a3cfb6b51b2"
+ },
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_001.csv",
+  "rows": 13104,
+  "sha256": "19c19763cc1e5ea0b2f05427790d89d0b48061bf0550e076acd4bf0ffd39322f"
+ },
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_002.csv",
+  "rows": 13105,
+  "sha256": "f565b845ebe11b8775bc216d40d0b10da7ad057aa0fd80fada9220ac67301332"
+ },
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_003.csv",
+  "rows": 13104,
+  "sha256": "25f4f306def0e8915233d0ee72c0ba6505119eecbe6782e2f35ddfe6bc471fc7"
+ },
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_004.csv",
+  "rows": 13104,
+  "sha256": "b4f5140b943f23f15d2a5f38d20461441c382afa20ed577362f8ec2f299a5713"
+ },
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_005.csv",
+  "rows": 13105,
+  "sha256": "3a50c259ef1fbbae0d9b589ac1f38ee4530351bdc428b3fea2c9364a3134c34a"
+ },
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_006.csv",
+  "rows": 13104,
+  "sha256": "539d024513e9fafb76255cc49ca4207394d8a30418ed17e72cf3715ce0a2da94"
+ },
+ {
+  "file": "answers/passage_only/gen/gemma9b/shard_007.csv",
+  "rows": 13105,
+  "sha256": "7e62a24718ea1f6200985c29d5dcb15beecdc62da7f6e744f136a35e3f8a77fe"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_000.csv",
+  "rows": 13104,
+  "sha256": "a221459ae0646f7a2b1777cbbf70fe3fe8448a6fbacf03fe9c520e9abcca79e0"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_001.csv",
+  "rows": 13104,
+  "sha256": "650b81e035d035bb326fb0b08b392a6908b21ed5a6ee69fa93445f9de8b449e0"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_002.csv",
+  "rows": 13105,
+  "sha256": "395b5092891d180ba903dde7ddb74b6b1272330bf4d6bd397e01ac3a37ca766f"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_003.csv",
+  "rows": 13104,
+  "sha256": "8c28aee4dba47ea77d3190ea67d5a34a67116ff080e82655f57f9851e993b4d7"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_004.csv",
+  "rows": 13104,
+  "sha256": "19d300045bb3de9dd17f3bc000f4a1b13848bc7080b2b8cc7e0ce9111b085740"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_005.csv",
+  "rows": 13105,
+  "sha256": "357addd8196842dc289c68405dd129fa4673ee3d9b0de82c7afefd3d72014cda"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_006.csv",
+  "rows": 13104,
+  "sha256": "8ac44a02e63c891a26106b15428693b42aa87f67b9e978b43096fa2b6ff0db2c"
+ },
+ {
+  "file": "answers/passage_only/gen/llama8b/shard_007.csv",
+  "rows": 13105,
+  "sha256": "ca9a2dd0c35b5359373b2688bf30d253776e782de0d62792edd287f63e96e294"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_000.csv",
+  "rows": 13104,
+  "sha256": "9878875e3dcf92279042381b448f4ad11f97a265e22f38ac145492033dc572fd"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_001.csv",
+  "rows": 13104,
+  "sha256": "81db3439c028079ede119c307c7f5e5c609c570f94299e3fa42f7324646be704"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_002.csv",
+  "rows": 13105,
+  "sha256": "2188a4b565e70a6a80f7ac78d45c096ff882a6d9492eb6e7a034750305f4a00c"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_003.csv",
+  "rows": 13104,
+  "sha256": "5c13df9bb3c93079cdceda7f5f3f4cda616656a147411ee3426b5df905a78f56"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_004.csv",
+  "rows": 13104,
+  "sha256": "d4d78dfbb798e299cbe177009074e41953607055896a2af15ae29f6b73ece87e"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_005.csv",
+  "rows": 13105,
+  "sha256": "d36447e2fa4f609847dba9db4d3709f2266a017aad8f3254bebb45ccab836c9a"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_006.csv",
+  "rows": 13104,
+  "sha256": "7fb2bcde9b269740b0a77280b0c4276d1cd40a37328fdb4b82f9d1ab2b756b43"
+ },
+ {
+  "file": "answers/passage_only/gen/mistral7b/shard_007.csv",
+  "rows": 13105,
+  "sha256": "69c3603db5dcbfc539d35e0e11c829b0cf19971a07a4a264d0e5191277323bfa"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_000.csv",
+  "rows": 8736,
+  "sha256": "a7fac05d57d1ba507cf7a6f16ae74d47a1a75db26161f077cb0c334ad4cc6f7e"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_001.csv",
+  "rows": 8736,
+  "sha256": "50caf286a604690354d881597a9b9bb7601c335b7ebb014f07d79f07dfd086fc"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_002.csv",
+  "rows": 8736,
+  "sha256": "4ed40ea6fd075dc99a0c7902ef9842fdeacbe97f3d29ce4467f2646cd014ffd9"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_003.csv",
+  "rows": 8737,
+  "sha256": "6ba2e77009e2139692bb86dd6e1efbd7efb1601449aba45e2d65d2ad2cd0d421"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_004.csv",
+  "rows": 8736,
+  "sha256": "5bcf66a4e0f11164d42729bdac8aea2a7f83efdaba0e1c3df22e18a81f9df490"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_005.csv",
+  "rows": 8736,
+  "sha256": "89266c82dedbb6dc5a2f28294d951a9fd6b90e1583a12069487e4d90fe76b265"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_006.csv",
+  "rows": 8736,
+  "sha256": "1f2a0eb3b8382f0bc812a1446f414859ef893b20482d64e81aef39cfbda08232"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_007.csv",
+  "rows": 8737,
+  "sha256": "c62b843f9439b27c9950835237b77548d0cb2ac7e2fe9f5fb9a0bb1c3e29889a"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_008.csv",
+  "rows": 8736,
+  "sha256": "9baa05942b86dc9639ba84bc4bda2f88b4cb660496f4f6ef3294dd93d4d7ce60"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_009.csv",
+  "rows": 8736,
+  "sha256": "093523991b0c1e5ca436b5aca4e5d6d6228f2aa99ec39086dfb3d4df2a926bb0"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_010.csv",
+  "rows": 8736,
+  "sha256": "0d30d424637ab92ed3be54d3ff6c9abad8587ecd09dca4809db1584fab951471"
+ },
+ {
+  "file": "answers/passage_only/gen/qwen14b/shard_011.csv",
+  "rows": 8737,
+  "sha256": "0c9a69d890ad4fa870ebde35c5e5ee80545ede19db4c2957920cd0cc3a73030f"
+ },
+ {
+  "file": "answers/heldout/gen/all/gemma9b/shard_000.csv",
+  "rows": 72021,
+  "sha256": "0c5c32b25c8b1daeb84516cdb9eef848be7bca45973b007c431af1d021946f9e"
+ },
+ {
+  "file": "answers/heldout/gen/all/llama8b/shard_000.csv",
+  "rows": 72021,
+  "sha256": "8bae90aab6a15cfd10930ef9df533f3ed2f2c739da1be9dd937555b4d8cd5d57"
+ },
+ {
+  "file": "answers/heldout/gen/all/mistral7b/shard_000.csv",
+  "rows": 72021,
+  "sha256": "a426f3fbb7d5389dfe137de35d594702a9c8063d253c978b54201c2b95b2169d"
+ },
+ {
+  "file": "answers/heldout/gen/all/qwen14b/shard_000.csv",
+  "rows": 72021,
+  "sha256": "5b8dfd7013910cd3ff91849a6e001f1a9b31bb17f0e2b49d11cd199c488958cf"
+ },
+ {
+  "file": "item_ids/rendering_audit_items.json",
+  "rows": null,
+  "sha256": "0278c74607bfc2d47fdcaa1614618158ddf13d2a66032ef29973847e6e067842"
+ },
+ {
+  "file": "item_ids/passage_only_sets.json",
+  "rows": null,
+  "sha256": "51a45473a0eea5f90d6307326a7a1e67e6f627eb52d4b683e6eb79d308b0c21c"
+ },
+ {
+  "file": "item_ids/heldout_items.json",
+  "rows": null,
+  "sha256": "8a5f2d63ab8a07d79266658a73e112777a5123fb02a9a9ee1a4311dca146a2a6"
+ },
+ {
+  "file": "item_ids/heldout_sets.json",
+  "rows": null,
+  "sha256": "8a21c7c1487d9a83c89a5b30d79013aebcef88d8d17ae880e48538b51bb72065"
+ }
+]

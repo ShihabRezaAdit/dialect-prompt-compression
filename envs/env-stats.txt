@@ -1,0 +1,6 @@
+# Measurement, audit sheets, statistics and the report.
+numpy
+scipy
+pandas
+statsmodels
+openpyxl

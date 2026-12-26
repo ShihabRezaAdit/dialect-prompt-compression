@@ -1,0 +1,77 @@
+% Figure 'fig2_design' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[x=1cm,y=1cm,font=\figfont]
+  \def\sm{\fontsize{6.8}{7.8}\selectfont}
+  \tikzset{
+    chip/.style={draw=black,line width=0.45pt,rounded corners=1.5pt,fill=white,inner xsep=1.6pt,inner ysep=1.3pt,font=\fontsize{6.0}{7}\selectfont,anchor=west,minimum height=0.36cm},
+    lane/.style={draw=black,line width=0.6pt,rounded corners=2pt,fill=#1,text=white,font=\figfont\bfseries,inner xsep=3pt,inner ysep=2.4pt,drop shadow={shadow xshift=0.6pt,shadow yshift=-0.6pt,opacity=0.28,fill=black}},
+    stage/.style={draw=black,line width=0.6pt,rounded corners=5pt,fill=#1},
+    stage/.default=white,
+    head/.style={paneltab=white,anchor=west}}
+  \path[use as bounding box] (0,0) rectangle (16.0,4.32);
+  \draw[figframe] (0.01,0.01) rectangle (15.99,4.31);
+  \def\yS{3.05}\def\yA{0.95}
+  % ---------------- data
+  \draw[stage] (0.14,0.30) rectangle (3.12,3.72);
+  \node[head] at (0.22,3.72) {\stepno{1}\ Paired data};
+  \pic[scale=1.15] at (0.52,2.08) {person};
+  \node[font=\sm,align=center] at (0.52,1.45) {same\\content};
+  \node[chip] at (1.02,2.95) {\textbf{Multi-VALUE}};
+  \node[font=\fontsize{6.2}{7}\selectfont,anchor=west] at (1.02,2.62) {SQuAD $\cdot$ HotpotQA};
+  \node[chip] at (1.02,2.18) {\textbf{REAL-AAE}};
+  \node[font=\fontsize{6.2}{7}\selectfont,anchor=west] at (1.02,1.85) {tweets (natural)};
+  \node[chip] at (1.02,1.41) {\textbf{ReDial}};
+  \node[font=\fontsize{6.2}{7}\selectfont,anchor=west] at (1.02,1.08) {speaker-written};
+  % ---------------- inputs
+  \node[lane=cSAE] (xs) at (3.72,\yS) {$x_{\text{SAE}}$};
+  \node[lane=cAAE] (xa) at (3.72,\yA) {$x_{\text{AAE}}$};
+  \draw[figarrow] (3.12,\yS) -- (xs.west);
+  \draw[figarrow] (3.12,\yA) -- (xa.west);
+  % ---------------- compressor
+  \draw[stage] (4.42,0.30) rectangle (7.94,3.72);
+  \node[head] at (4.50,3.72) {\stepno{2}\ Compressor $C(x,\rho)$};
+  \node[chip] at (4.52,3.05) {\mkLingua\ LLMLingua};
+  \node[chip] at (6.44,3.05) {\mkLinguaTwo\ LLMLingua-2};
+  \node[chip] at (4.52,2.56) {\mkSelCon\ Selective Context};
+  \node[chip] at (6.44,2.56) {\mkRecomp\ RECOMP};
+  \node[chip] at (4.52,2.07) {\mkLong\ LongLLMLingua};
+  \node[chip] at (6.44,2.07) {\mkRandom\ Random};
+  \draw[black!40,line width=0.4pt,dashed] (4.52,1.72) -- (7.84,1.72);
+  \node[font=\sm,anchor=west] at (4.52,1.42) {$\rho\in\{0.75,\ \mathbf{0.50},\ 0.33\}$};
+  \node[font=\sm,anchor=west] at (4.52,1.05) {Random keeps $|C(x)|$ words};
+  \node[font=\sm,anchor=west] at (4.52,0.62) {same $C$ and $\rho$ in both lanes};
+  \draw[figarrow] (xs.east) -- (4.42,\yS);
+  \draw[figarrow] (xa.east) -- (4.42,\yA);
+  % ---------------- compressed
+  \node[lane=cSAE] (cs) at (8.56,\yS) {$\tilde{x}_{\text{SAE}}$};
+  \node[lane=cAAE] (ca) at (8.56,\yA) {$\tilde{x}_{\text{AAE}}$};
+  \draw[figarrow] (7.94,\yS) -- (cs.west);
+  \draw[figarrow] (7.94,\yA) -- (ca.west);
+  % ---------------- answer model
+  \draw[stage] (9.22,0.30) rectangle (12.12,3.72);
+  \node[head] at (9.30,3.72) {\stepno{3}\ LLM $f(\tilde{x},q)$};
+  \foreach \x/\y/\n in {9.78/3.00/{Llama-3.1\\8B},11.10/3.00/{Qwen2.5\\14B},9.78/1.70/{Mistral\\7B},11.10/1.70/{Gemma-2\\9B}}{
+    \pic[scale=0.86] at (\x+0.32,\y+0.08) {bot};
+    \node[font=\fontsize{6.4}{7.2}\selectfont\bfseries,anchor=north,align=center] at (\x+0.32,\y-0.20) {\n};
+  }
+  \node[font=\fontsize{6.2}{7}\selectfont,anchor=south] at (10.67,0.34) {greedy $\cdot$ vLLM $\cdot$ +70B FP8};
+  \draw[figarrow] (cs.east) -- (9.22,\yS);
+  \draw[figarrow] (ca.east) -- (9.22,\yA);
+  % ---------------- outputs
+  \node[lane=cSAE] (ys) at (12.72,\yS) {$\hat{y}_{\text{SAE}}$};
+  \node[lane=cAAE] (ya) at (12.72,\yA) {$\hat{y}_{\text{AAE}}$};
+  \draw[figarrow] (12.12,\yS) -- (ys.west);
+  \draw[figarrow] (12.12,\yA) -- (ya.west);
+  % ---------------- measures
+  \draw[stage] (13.38,0.30) rectangle (15.86,3.72);
+  \node[head] at (13.44,3.72) {\stepno{4}\ Measures};
+  \node[chip,minimum width=2.2cm,align=center] (ms) at (13.52,3.10) {$\Delta_{\text{surv}}$ marker survival};
+  \node[chip,minimum width=2.2cm] (mf) at (13.52,2.45) {$\Delta_{\text{flip}}$ answer flips};
+  \node[chip,minimum width=2.2cm] (mg) at (13.52,1.80) {$\Delta_{\text{gap}}$ F1 gap change};
+  \node[font=\fontsize{6.2}{7.2}\selectfont,align=center] at (14.62,0.80) {paired cluster bootstrap\\Holm correction};
+  \draw[black,line width=0.65pt] (ys.east) -| (13.24,\yA) -- (ya.east);
+  \draw[figarrow] (13.24,2.12) -- (13.52,2.12);
+  % compressed texts go straight to marker survival
+  \draw[figarrow,rounded corners=3pt] (cs.north) |- (15.30,4.02) -- (15.30,3.30);
+  \node[fill=white,inner sep=1pt,font=\fontsize{6.2}{7}\selectfont] at (10.67,4.02) {word alignment: which AAE markers survive};
+\end{tikzpicture}%

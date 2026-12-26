@@ -1,0 +1,27 @@
+% Figure 'figA_scorer' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[font=\figfont]
+  \begin{axis}[paper,name=sq0,at={(0pt,0pt)},width=116pt,height=100pt,ymin=-50,ymax=60,ytick={-40,-20,0,20,40,60},xmin=0.6,xmax=5.4,xtick={1,2,3,4,5},xlabel={quintile of score difference},xlabel style={yshift=2pt},title={LLMLingua: Llama-2 surprisal},title style={paneltab=cLingua!18,draw=none,fill=none},ylabel={survival difference (pp)},ylabel style={}]
+    % >>> GENERATED FIGURE app-scorer-0 (reproduce/make_figures.py)
+    \addplot+[pL1,sharp plot,line width=1pt] coordinates {(1,12.219) (2,6.828) (3,9.959) (4,11.337) (5,11.112)};
+    \addplot+[pL1h,sharp plot,line width=1pt,densely dashed] coordinates {(1,-1.27) (2,-6.95) (3,-8.514) (4,-7.188) (5,-5.444)};
+    
+% <<< END GENERATED FIGURE app-scorer-0
+  \end{axis}
+  \begin{axis}[paper,name=sq1,at={(128pt,0pt)},width=116pt,height=100pt,ymin=-50,ymax=60,ytick={-40,-20,0,20,40,60},xmin=0.6,xmax=5.4,xtick={1,2,3,4,5},xlabel={quintile of score difference},xlabel style={yshift=2pt},title={LLMLingua-2: keep probability},title style={paneltab=cLinguaTwo!18,draw=none,fill=none},yticklabels={}]
+    % >>> GENERATED FIGURE app-scorer-1 (reproduce/make_figures.py)
+    \addplot+[pL2,sharp plot,line width=1pt] coordinates {(1,-46.036) (2,-5.211) (3,-0.045) (4,0.02) (5,13.617)};
+    \addplot+[pL2h,sharp plot,line width=1pt,densely dashed] coordinates {(1,-30.142) (2,-5.869) (3,-1.307) (4,6.849) (5,33.83)};
+    
+% <<< END GENERATED FIGURE app-scorer-1
+  \end{axis}
+  \begin{axis}[paper,name=sq2,at={(256pt,0pt)},width=116pt,height=100pt,ymin=-50,ymax=60,ytick={-40,-20,0,20,40,60},xmin=0.6,xmax=5.4,xtick={1,2,3,4,5},xlabel={quintile of score difference},xlabel style={yshift=2pt},title={Selective Context: GPT-2 self-information},title style={paneltab=cSelCon!18,draw=none,fill=none},yticklabels={}]
+    % >>> GENERATED FIGURE app-scorer-2 (reproduce/make_figures.py)
+    \addplot+[pSC,sharp plot,line width=1pt] coordinates {(1,-11.548) (2,8.986) (3,22.655) (4,34.508) (5,46.917)};
+    \addplot+[pSCh,sharp plot,line width=1pt,densely dashed] coordinates {(1,-36.966) (2,-10.409) (3,8.798) (4,29.411) (5,55.22)};
+    
+% <<< END GENERATED FIGURE app-scorer-2
+  \end{axis}
+  \node[legendbox,draw=none,fill=none,anchor=south,align=center] at ($(current bounding box.north)+(0,3pt)$) {\tikz[baseline=-0.6ex]{\draw[cInk,line width=1pt] (0,0) -- (0.42,0); \draw[black,line width=0.3pt,fill=cInk] (0.21,0) circle (0.06);}\ SQuAD (rendered AAE), filled\qquad\tikz[baseline=-0.6ex]{\draw[cInk,line width=1pt,densely dashed] (0,0) -- (0.42,0); \draw[cInk,line width=0.7pt,fill=white] (0.21,0) circle (0.055);}\ Tweets (natural AAE), hollow};
+  \draw[figframe] ($(current bounding box.south west)+(-4pt,-4pt)$) rectangle ($(current bounding box.north east)+(4pt,4pt)$);
+\end{tikzpicture}%

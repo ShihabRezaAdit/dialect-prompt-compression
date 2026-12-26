@@ -1,0 +1,80 @@
+{
+ "flip_excess_by_score_tertile": [
+  {
+   "flip_excess_mean": 0.04222317553480579,
+   "paragraphs": 677,
+   "score_diff_mean": 1.809910454304067,
+   "tertile": 1
+  },
+  {
+   "flip_excess_mean": 0.0697490039465324,
+   "paragraphs": 677,
+   "score_diff_mean": 2.7846756815732756,
+   "tertile": 2
+  },
+  {
+   "flip_excess_mean": 0.05602221015750645,
+   "paragraphs": 677,
+   "score_diff_mean": 3.9825053781851016,
+   "tertile": 3
+  }
+ ],
+ "score_vs_flip_excess": {
+  "llama8b": {
+   "ci95": [
+    -0.022050786983472504,
+    0.0674070345790512
+   ],
+   "clusters": 2031,
+   "estimate": 0.021713021925839456,
+   "points": 2031
+  },
+  "qwen14b": {
+   "ci95": [
+    -0.019436389033731644,
+    0.06657635686605073
+   ],
+   "clusters": 2031,
+   "estimate": 0.022537213662637,
+   "points": 2031
+  },
+  "mistral7b": {
+   "ci95": [
+    -0.0030755128027082227,
+    0.08360801636557728
+   ],
+   "clusters": 2031,
+   "estimate": 0.03949033926886063,
+   "points": 2031
+  },
+  "gemma9b": {
+   "ci95": [
+    -0.029034450173109516,
+    0.05759051152141645
+   ],
+   "clusters": 2031,
+   "estimate": 0.013905607056872169,
+   "points": 2031
+  },
+  "pooled": {
+   "ci95": [
+    -0.01579140576738433,
+    0.07009337378897025
+   ],
+   "clusters": 2031,
+   "estimate": 0.027341205684522727,
+   "points": 2031
+  }
+ },
+ "score_vs_survival": {
+  "ci95": [
+   0.43963859147325185,
+   0.4612418872556834
+  ],
+  "clusters": 2035,
+  "estimate": 0.4506968167126073,
+  "points": 25277
+ },
+ "spans": 25277,
+ "status": "exploratory, added on 12 December 2026; no tests"
+}

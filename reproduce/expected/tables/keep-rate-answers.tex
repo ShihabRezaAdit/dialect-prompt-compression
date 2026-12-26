@@ -1,0 +1,25 @@
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Compressor & Llama-3.1-8B & Qwen2.5-14B & Mistral-7B & Gemma-2-9B \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Keep rate 0.75, flip difference (pp)}} \\
+LLMLingua & +1.4 [\textminus{}0.0, +2.9] & +0.7 [\textminus{}0.7, +2.1] & +0.4 [\textminus{}1.0, +1.8] & +1.5 [\textminus{}0.1, +2.9] \\
+LLMLingua-2 & +0.9 [\textminus{}0.5, +2.3] & +1.1 [\textminus{}0.2, +2.5] & +1.0 [\textminus{}0.5, +2.5] & +2.9 [+1.4, +4.4] \\
+Selective Context & +2.6 [+1.1, +4.1] & +2.0 [+0.6, +3.4] & +2.6 [+1.1, +4.1] & +2.7 [+1.2, +4.0] \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Keep rate 0.75, gap change (F1 points)}} \\
+LLMLingua & +2.9 [+1.8, +4.0] & +2.3 [+1.1, +3.4] & +1.8 [+0.7, +2.8] & +3.5 [+2.3, +4.6] \\
+LLMLingua-2 & \textminus{}1.1 [\textminus{}2.2, \textminus{}0.0] & \textminus{}1.1 [\textminus{}2.2, \textminus{}0.1] & +0.1 [\textminus{}0.9, +1.1] & \textminus{}1.2 [\textminus{}2.2, \textminus{}0.1] \\
+Selective Context & +1.4 [+0.4, +2.4] & +1.0 [+0.0, +1.9] & +0.9 [+0.0, +1.9] & +1.3 [+0.4, +2.1] \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Keep rate 0.33, flip difference (pp)}} \\
+LLMLingua & +0.5 [\textminus{}0.6, +1.5] & \textminus{}0.6 [\textminus{}1.6, +0.4] & +0.1 [\textminus{}0.9, +1.1] & \textminus{}0.3 [\textminus{}1.3, +0.6] \\
+LLMLingua-2 & +0.7 [\textminus{}0.4, +1.7] & +0.9 [\textminus{}0.2, +2.0] & +1.0 [\textminus{}0.1, +2.0] & +2.7 [+1.6, +3.7] \\
+Selective Context & +4.5 [+3.3, +5.7] & +5.7 [+4.5, +6.9] & +4.4 [+3.3, +5.6] & +4.9 [+3.7, +6.1] \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Keep rate 0.33, gap change (F1 points)}} \\
+LLMLingua & +1.6 [+0.5, +2.8] & +0.8 [\textminus{}0.5, +1.9] & +0.2 [\textminus{}0.9, +1.2] & +1.1 [\textminus{}0.1, +2.2] \\
+LLMLingua-2 & \textminus{}0.1 [\textminus{}1.4, +1.1] & \textminus{}0.2 [\textminus{}1.5, +1.1] & +0.7 [\textminus{}0.5, +1.8] & \textminus{}0.0 [\textminus{}1.3, +1.2] \\
+Selective Context & +5.1 [+3.8, +6.4] & +6.0 [+4.7, +7.3] & +3.9 [+2.6, +5.1] & +5.6 [+4.3, +6.9] \\
+\bottomrule
+\end{tabular}

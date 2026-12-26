@@ -1,0 +1,43 @@
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Condition & Llama-3.1-8B & Qwen2.5-14B & Mistral-7B & Gemma-2-9B \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Flip difference (pp)}} \\
+Selective Context & +4.7 [+2.3, +7.0] & +6.7 [+4.6, +9.0] & +3.8 [+1.3, +6.1] & +9.2 [+6.8, +11.5] \\
+\quad random, its length per paragraph & \textminus{}2.6 [\textminus{}5.2, +0.1] & +1.7 [\textminus{}0.7, +4.1] & +1.8 [\textminus{}0.9, +4.3] & +5.2 [+2.7, +7.9] \\
+\quad difference & +7.3 [+4.1, +10.6] & +5.0 [+1.9, +8.2] & +2.0 [\textminus{}1.1, +5.4] & +4.0 [+0.4, +7.4] \\
+LLMLingua & +0.2 [\textminus{}1.5, +1.8] & +2.5 [+1.0, +4.1] & +2.8 [+1.0, +4.6] & +3.0 [+1.3, +4.7] \\
+\quad random, its length & \textminus{}1.6 [\textminus{}4.0, +0.5] & \textminus{}0.1 [\textminus{}2.6, +2.3] & +1.5 [\textminus{}1.0, +3.9] & +3.7 [+1.3, +6.1] \\
+\quad difference & +1.8 [\textminus{}0.7, +4.4] & +2.6 [\textminus{}0.1, +5.0] & +1.3 [\textminus{}1.3, +4.2] & \textminus{}0.7 [\textminus{}3.6, +2.1] \\
+LLMLingua-2 & +5.2 [+2.9, +7.6] & +7.1 [+4.8, +9.3] & +5.2 [+2.8, +7.5] & +12.0 [+9.8, +14.4] \\
+\quad random, its length & +1.5 [\textminus{}0.9, +3.8] & +2.5 [+0.0, +5.0] & +1.6 [\textminus{}0.9, +4.1] & +7.7 [+5.4, +10.0] \\
+\quad difference & +3.8 [+0.7, +6.8] & +4.6 [+1.5, +7.7] & +3.6 [+0.5, +6.6] & +4.4 [+1.0, +7.6] \\
+LongLLMLingua & +5.7 [+3.4, +7.9] & +6.0 [+3.6, +8.3] & +3.9 [+1.6, +6.2] & +6.9 [+4.7, +9.2] \\
+\quad random, its length & +4.1 [+1.6, +6.8] & +6.0 [+3.5, +8.5] & +3.2 [+0.6, +5.8] & +10.2 [+7.7, +12.9] \\
+\quad difference & +1.6 [\textminus{}1.7, +4.6] & +0.1 [\textminus{}3.1, +3.2] & +0.7 [\textminus{}2.7, +4.0] & \textminus{}3.2 [\textminus{}6.7, \textminus{}0.1] \\
+RECOMP & +2.7 [+0.3, +5.2] & +4.6 [+2.2, +7.1] & +4.0 [+1.5, +6.3] & +9.5 [+7.1, +12.0] \\
+\quad random words, its length & +0.9 [\textminus{}1.6, +3.3] & +1.8 [\textminus{}0.8, +4.3] & +0.5 [\textminus{}2.0, +3.0] & +6.8 [+4.4, +9.2] \\
+\quad random sentences, its length & +0.8 [\textminus{}2.1, +3.8] & +4.1 [+1.2, +6.9] & +4.4 [+1.8, +7.2] & +6.6 [+3.6, +9.7] \\
+\quad difference, random words & +1.8 [\textminus{}1.5, +4.9] & +2.8 [\textminus{}0.4, +6.1] & +3.4 [+0.1, +6.7] & +2.7 [\textminus{}0.7, +6.1] \\
+\quad difference, random sentences & +1.9 [\textminus{}1.8, +5.4] & +0.5 [\textminus{}3.0, +3.9] & \textminus{}0.4 [\textminus{}3.8, +3.0] & +2.9 [\textminus{}0.9, +6.4] \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Gap change (F1 points)}} \\
+Selective Context & +2.1 [\textminus{}0.1, +4.4] & +2.2 [+0.0, +4.3] & +1.4 [\textminus{}0.6, +3.4] & \textminus{}1.8 [\textminus{}4.0, +0.2] \\
+\quad random, its length per paragraph & \textminus{}2.0 [\textminus{}4.5, +0.4] & \textminus{}0.9 [\textminus{}3.4, +1.6] & +0.0 [\textminus{}2.1, +2.2] & \textminus{}3.9 [\textminus{}6.3, \textminus{}1.6] \\
+\quad difference & +4.1 [+1.3, +6.9] & +3.1 [+0.4, +5.7] & +1.4 [\textminus{}1.0, +3.8] & +2.1 [\textminus{}0.6, +4.7] \\
+LLMLingua & \textminus{}0.9 [\textminus{}3.0, +1.2] & \textminus{}1.5 [\textminus{}3.5, +0.7] & +0.7 [\textminus{}1.0, +2.4] & \textminus{}5.3 [\textminus{}7.3, \textminus{}3.3] \\
+\quad random, its length & +0.1 [\textminus{}2.4, +2.8] & \textminus{}0.8 [\textminus{}3.6, +1.8] & \textminus{}0.0 [\textminus{}2.3, +2.4] & \textminus{}3.6 [\textminus{}6.0, \textminus{}1.1] \\
+\quad difference & \textminus{}1.0 [\textminus{}3.9, +1.7] & \textminus{}0.6 [\textminus{}3.2, +2.1] & +0.8 [\textminus{}1.6, +3.1] & \textminus{}1.7 [\textminus{}4.3, +0.8] \\
+LLMLingua-2 & +2.2 [+0.2, +4.0] & +2.8 [+0.8, +4.7] & +4.4 [+2.7, +6.1] & \textminus{}3.1 [\textminus{}5.1, \textminus{}1.3] \\
+\quad random, its length & +1.4 [\textminus{}1.0, +3.7] & +0.2 [\textminus{}2.4, +2.9] & +1.8 [\textminus{}0.5, +4.0] & \textminus{}2.6 [\textminus{}5.1, +0.0] \\
+\quad difference & +0.8 [\textminus{}1.7, +3.3] & +2.6 [+0.1, +5.3] & +2.6 [+0.4, +4.8] & \textminus{}0.6 [\textminus{}3.2, +2.0] \\
+LongLLMLingua & +3.1 [+0.8, +5.4] & +3.1 [+0.7, +5.5] & +2.5 [+0.4, +4.4] & \textminus{}2.6 [\textminus{}4.9, \textminus{}0.4] \\
+\quad random, its length & +2.7 [+0.3, +5.2] & +1.7 [\textminus{}0.9, +4.3] & +3.0 [+0.8, +5.3] & \textminus{}1.3 [\textminus{}3.8, +1.3] \\
+\quad difference & +0.4 [\textminus{}2.4, +3.2] & +1.4 [\textminus{}1.6, +4.2] & \textminus{}0.6 [\textminus{}3.2, +1.9] & \textminus{}1.3 [\textminus{}4.3, +1.4] \\
+RECOMP & +1.4 [\textminus{}0.5, +3.4] & +0.2 [\textminus{}1.7, +2.2] & +2.3 [+0.5, +4.1] & +0.2 [\textminus{}1.4, +2.0] \\
+\quad random words, its length & \textminus{}1.3 [\textminus{}3.8, +1.2] & \textminus{}1.6 [\textminus{}4.3, +1.0] & +0.2 [\textminus{}2.0, +2.3] & \textminus{}5.0 [\textminus{}7.5, \textminus{}2.6] \\
+\quad random sentences, its length & \textminus{}1.0 [\textminus{}3.6, +1.9] & \textminus{}0.9 [\textminus{}3.7, +2.0] & +1.3 [\textminus{}1.0, +3.5] & \textminus{}3.4 [\textminus{}6.1, \textminus{}0.8] \\
+\quad difference, random words & +2.7 [+0.2, +5.3] & +1.8 [\textminus{}0.9, +4.6] & +2.1 [\textminus{}0.1, +4.4] & +5.3 [+2.7, +7.8] \\
+\quad difference, random sentences & +2.4 [\textminus{}0.5, +5.1] & +1.1 [\textminus{}1.8, +4.0] & +1.0 [\textminus{}1.3, +3.5] & +3.7 [+0.8, +6.4] \\
+\bottomrule
+\end{tabular}

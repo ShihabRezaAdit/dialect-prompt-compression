@@ -1,0 +1,295 @@
+{
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 86
+ },
+ "config_sha256": "317b6b2e7f8ed39b9de7f3c29d6c3f21482ba2aac49213a56050ca6f9e7c92da",
+ "inter_rater": {
+  "ANSWER_PRESERVED": {
+   "ac1": 0.9932887407440549,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": 0.0,
+   "kappa_bootstrap": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "draws": 2000,
+    "undefined_draws": 721
+   },
+   "n": 150,
+   "percent_agreement": 99.33333333333333,
+   "table_rows_A": [
+    [
+     149,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "A_no_pairs_also_no_by_B": {
+   "A_no": 13,
+   "B_also_no": 10,
+   "B_yes": 3
+  },
+  "CONTENT_PRESERVED": {
+   "ac1": 0.8553970909297117,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": 0.48233861144945206,
+   "kappa_bootstrap": {
+    "ci95": [
+     0.26762530718226896,
+     0.6762679408711831
+    ],
+    "draws": 2000,
+    "undefined_draws": 0
+   },
+   "n": 150,
+   "percent_agreement": 88.66666666666667,
+   "table_rows_A": [
+    [
+     123,
+     14
+    ],
+    [
+     3,
+     10
+    ]
+   ]
+  },
+  "FLUENCY": {
+   "ac1": 0.5300533766535159,
+   "categories": [
+    "NONE",
+    "MINOR",
+    "SEVERE"
+   ],
+   "kappa": 0.2787177203918076,
+   "kappa_bootstrap": {
+    "ci95": [
+     0.14359537428776792,
+     0.40352954862518253
+    ],
+    "draws": 2000,
+    "undefined_draws": 0
+   },
+   "n": 150,
+   "percent_agreement": 64.0,
+   "table_rows_A": [
+    [
+     10,
+     12,
+     0
+    ],
+    [
+     0,
+     77,
+     42
+    ],
+    [
+     0,
+     0,
+     9
+    ]
+   ],
+   "weighted_kappa_linear": 0.3489792637839578
+  },
+  "TIME_HABIT_SHIFT": {
+   "ac1": 0.9699428914938384,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": 0.7635933806146576,
+   "kappa_bootstrap": {
+    "ci95": [
+     0.4797687861271672,
+     0.9488054607508529
+    ],
+    "draws": 2000,
+    "undefined_draws": 0
+   },
+   "n": 150,
+   "percent_agreement": 97.33333333333334,
+   "table_rows_A": [
+    [
+     7,
+     2
+    ],
+    [
+     2,
+     139
+    ]
+   ]
+  },
+  "content_yes_rate": {
+   "A": {
+    "n": 150,
+    "share": 0.9133333333333333,
+    "wilson95": [
+     0.8573717762637809,
+     0.9486528217252759
+    ],
+    "yes": 137
+   },
+   "B": {
+    "n": 150,
+    "share": 0.84,
+    "wilson95": [
+     0.7729603179581628,
+     0.890059915871545
+    ],
+    "yes": 126
+   }
+  },
+  "strict_d5": {
+   "ac1": 0.8439306358381502,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": 0.48786039453717783,
+   "kappa_bootstrap": {
+    "ci95": [
+     0.2767403761012885,
+     0.6706192358366273
+    ],
+    "draws": 2000,
+    "undefined_draws": 0
+   },
+   "n": 150,
+   "percent_agreement": 88.0,
+   "table_rows_A": [
+    [
+     121,
+     15
+    ],
+    [
+     3,
+     11
+    ]
+   ]
+  }
+ },
+ "intra_rater": {
+  "ANSWER_PRESERVED": {
+   "ac1": 1.0,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": null,
+   "kappa_note": "both raters used only the label YES (chance agreement 1)",
+   "n": 20,
+   "percent_agreement": 100.0,
+   "table_rows_A": [
+    [
+     20,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "CONTENT_PRESERVED": {
+   "ac1": 1.0,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": 1.0,
+   "n": 20,
+   "percent_agreement": 100.0,
+   "table_rows_A": [
+    [
+     17,
+     0
+    ],
+    [
+     0,
+     3
+    ]
+   ]
+  },
+  "FLUENCY": {
+   "ac1": 1.0,
+   "categories": [
+    "NONE",
+    "MINOR",
+    "SEVERE"
+   ],
+   "kappa": 1.0,
+   "n": 20,
+   "percent_agreement": 100.0,
+   "table_rows_A": [
+    [
+     4,
+     0,
+     0
+    ],
+    [
+     0,
+     14,
+     0
+    ],
+    [
+     0,
+     0,
+     2
+    ]
+   ],
+   "weighted_kappa_linear": 0.9999999999999996
+  },
+  "TIME_HABIT_SHIFT": {
+   "ac1": 1.0,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": 1.0,
+   "n": 20,
+   "percent_agreement": 100.0,
+   "table_rows_A": [
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  "strict_d5": {
+   "ac1": 1.0,
+   "categories": [
+    "YES",
+    "NO"
+   ],
+   "kappa": 1.0,
+   "n": 20,
+   "percent_agreement": 100.0,
+   "table_rows_A": [
+    [
+     17,
+     0
+    ],
+    [
+     0,
+     3
+    ]
+   ]
+  }
+ }
+}

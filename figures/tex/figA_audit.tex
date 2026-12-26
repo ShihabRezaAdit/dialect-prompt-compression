@@ -1,0 +1,21 @@
+% Figure 'figA_audit' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[font=\figfont]
+  \begin{axis}[paper,name=a,width=150pt,height=34pt,xmin=70,xmax=104,xtick={70,80,90,100},ymin=-0.6,ymax=1.6,ytick={0,1},yticklabels={annotator 2,annotator 1},ymajorgrids=false,xmajorgrids,extra y ticks={},xlabel={content preserved (\%, Wilson 95\% CI)},xlabel style={yshift=2pt},title={(a) Content preserved},title style={draw=none,fill=none}]
+    % >>> GENERATED FIGURE app-audit-0 (reproduce/make_figures.py)
+    \addplot+[only marks,color=cSAE,mark=*,mark size=2pt,mark options={draw=black,line width=0.3pt,fill=cSAE},cix] coordinates {(91.333,1) -= (5.596,0) += (3.532,0) (84,0) -= (6.704,0) += (5.006,0)};
+    
+% <<< END GENERATED FIGURE app-audit-0
+    \node[anchor=west,font=\figfont] at (axis cs:95.465,1) {137/150};
+    \node[anchor=west,font=\figfont] at (axis cs:89.606,0) {126/150};
+  \end{axis}
+  \begin{axis}[paper,at={(a.south west)},anchor=north west,yshift=-46pt,width=150pt,height=34pt,xbar stacked,bar width=9pt,xmin=0,xmax=150,ymin=-0.6,ymax=1.6,ytick={0,1},yticklabels={annotator 2,annotator 1},ymajorgrids=false,xmajorgrids,extra y ticks={},xlabel={pairs of 150},xlabel style={yshift=2pt},title={(b) Fluency: none, minor, severe},title style={draw=none,fill=none},nodes near coords,nodes near coords style={font=\figfont\bfseries,color=black},every node near coord/.append style={xshift=0pt}]
+    % >>> GENERATED FIGURE app-audit-1 (reproduce/make_figures.py)
+    \addplot[fill=cOk!45,draw=black,line width=0.5pt] coordinates {(22,1) (10,0)};
+    \addplot[fill=cWarn!70,draw=black,line width=0.5pt] coordinates {(119,1) (89,0)};
+    \addplot[fill=cBad!75,draw=black,line width=0.5pt] coordinates {(9,1) (51,0)};
+    
+% <<< END GENERATED FIGURE app-audit-1
+  \end{axis}
+  \draw[figframe] ($(current bounding box.south west)+(-4pt,-4pt)$) rectangle ($(current bounding box.north east)+(4pt,4pt)$);
+\end{tikzpicture}%

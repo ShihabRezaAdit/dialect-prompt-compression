@@ -1,0 +1,30 @@
+{
+ "passage_A": {
+  "coref_dependent_features": [
+   "anaphoric_it",
+   "it_is_referential",
+   "null_referential_pronouns"
+  ],
+  "failed": 25,
+  "n": 2067,
+  "no_coref": 304,
+  "no_coref_sentences": 339,
+  "not_usable_rate": 0.012094823415578132,
+  "quote_protected": 638,
+  "sentence_fallback": 202,
+  "too_long": 0,
+  "whole": 1536
+ },
+ "question_A": {
+  "coref_dependent_features": [],
+  "failed": 42,
+  "n": 10570,
+  "no_coref": 0,
+  "no_coref_sentences": 0,
+  "not_usable_rate": 0.003973509933774834,
+  "quote_protected": 96,
+  "sentence_fallback": 0,
+  "too_long": 0,
+  "whole": 10528
+ }
+}

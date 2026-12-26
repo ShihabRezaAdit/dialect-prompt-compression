@@ -1,0 +1,14 @@
+\begin{tabular}{@{}p{4.9cm}p{3.6cm}p{2.9cm}p{3.2cm}@{}}
+\toprule
+Test & Measure & Estimate & What the decision rule found \\
+\midrule
+Does LLMLingua keep AAE marker words and their SAE counterparts at different rates? & survival difference, rendered SQuAD (pp) & +11.5 [+10.7, +12.3] & AAE markers kept more often \\
+Does LLMLingua-2 keep AAE marker words and their SAE counterparts at different rates? & survival difference, rendered SQuAD (pp) & \textminus{}8.1 [\textminus{}8.7, \textminus{}7.5] & AAE markers kept less often \\
+Does Selective Context keep AAE marker words and their SAE counterparts at different rates? & survival difference, rendered SQuAD (pp) & +21.0 [+20.3, +21.7] & AAE markers kept more often \\
+Does length-matched random deletion keep AAE and SAE words at the same rate? & survival difference, random deletion (pp) & \textminus{}0.7 [\textminus{}1.6, +0.1]\textsuperscript{a} & equivalent within $\pm$3 pp\chg{; still at $\pm$1.7 pp} \\
+Does an AAE question change whether the gold answer survives question-aware compression? & answer-survival difference, question-aware compression (pp) & \textminus{}0.3 [\textminus{}0.7, +0.0]\textsuperscript{a} & no difference detected; equivalent within $\pm$3 pp\chg{; still at $\pm$0.7 pp} \\
+Does compression widen the accuracy gap between SAE and AAE? & gap change, 12 model--compressor settings (F1 points) & 4 wider, 3 narrower & no consistent direction \\
+Does compression change AAE answers more often than SAE answers? & flip difference, 12 model--compressor settings (pp) & 12 of 12 higher, +1.3 to +8.7 & more often for AAE in 12 of 12 settings \\
+Do questions that lose more AAE markers lose more accuracy? & marker-loss slope, 3 compressors & 0 of 3 distinguishable from zero & no link shown; a modest link not ruled out \\
+\bottomrule
+\end{tabular}

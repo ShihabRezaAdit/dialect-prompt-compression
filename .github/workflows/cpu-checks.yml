@@ -1,0 +1,25 @@
+# CPU checks: unit tests, table and figure rebuild against the paper, and the recomputation of the main answer
+# results and the held-out tests from the per-item data. Package versions as in envs/lock/env-stats.lock.txt.
+name: CPU checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  cpu-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4            # a git checkout: one test reads the current commit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install numpy==2.4.6 scipy==1.17.1 PyYAML==6.0.4 openpyxl==3.1.5
+      - name: Unit tests
+        run: python tests/run_tests.py
+      - name: Tables against the paper
+        run: python reproduce/make_tables.py --check
+      - name: Figure data against the paper
+        run: python reproduce/make_figures.py --check
+      - name: Recompute the main answer results and the held-out tests
+        run: python reproduce/recompute_answers.py

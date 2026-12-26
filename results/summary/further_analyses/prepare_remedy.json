@@ -1,0 +1,74 @@
+{
+ "closeness": {
+  "AAVE to SAE": {
+   "mean": 0.8737161822249871,
+   "passages": 2042
+  },
+  "changed SAE words restored": {
+   "mean": 0.6305833712670285,
+   "passages": 2039
+  },
+  "numbers kept in the rewrite of AAVE": {
+   "mean": 0.9770453794563653,
+   "passages": 1458
+  },
+  "rewrite of AAVE identical to SAE": {
+   "mean": 0.031831537708129284,
+   "passages": 2042
+  },
+  "rewrite of AAVE to SAE": {
+   "mean": 0.9403380077678225,
+   "passages": 2042
+  },
+  "rewrite of SAE to SAE": {
+   "mean": 0.9937999086782716,
+   "passages": 2042
+  },
+  "words, rewrite of AAVE / AAVE": {
+   "mean": 1.005240058637044,
+   "passages": 2042
+  }
+ },
+ "passages": 2042,
+ "prompts_per_model": {
+  "remedy": 57156,
+  "remedy_rd": 2648
+ },
+ "rewrites": {
+  "replaced_by_original": {
+   "redial|A": 0,
+   "redial|S": 0,
+   "squad|A": 0,
+   "squad|S": 0
+  },
+  "texts": 5932,
+  "unchanged": {
+   "redial|A": 88,
+   "redial|S": 435,
+   "squad|A": 2,
+   "squad|S": 795
+  }
+ },
+ "words_kept": {
+  "redial|A": {
+   "both after the cut": 0.5788269845909746,
+   "normal SC, whole": 0.5986199560763451,
+   "remedy": 0.6145907262435595
+  },
+  "redial|S": {
+   "both after the cut": 0.6105346468565936,
+   "normal SC, whole": 0.6142046872917687,
+   "remedy": 0.6188479576014596
+  },
+  "squad|A": {
+   "both after the cut": 0.5975631120440734,
+   "normal SC, whole": 0.6046770435131471,
+   "remedy": 0.6218425657442046
+  },
+  "squad|S": {
+   "both after the cut": 0.6065659386142342,
+   "normal SC, whole": 0.6083610327027613,
+   "remedy": 0.6123034128459546
+  }
+ }
+}

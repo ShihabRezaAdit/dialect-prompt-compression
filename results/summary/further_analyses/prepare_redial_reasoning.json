@@ -1,0 +1,29 @@
+{
+ "full": 3360,
+ "keep_checks": {
+  "R": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 480,
+   "without_reference": 0
+  },
+  "RL1": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 480,
+   "without_reference": 0
+  },
+  "RSC": {
+   "max_abs_word_difference": 0,
+   "mismatched": 0,
+   "texts": 480,
+   "without_reference": 0
+  }
+ },
+ "pairs": 240,
+ "prompts_per_model": 3360,
+ "templates": {
+  "comprehensive|A": 1,
+  "comprehensive|S": 1
+ }
+}

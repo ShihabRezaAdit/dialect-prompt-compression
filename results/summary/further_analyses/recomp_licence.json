@@ -1,0 +1,14 @@
+{
+ "repo": "fangyuan/nq_extractive_compressor",
+ "revision": "46f98c1f57fa919c72d86ced16e3ece3403f9e9e",
+ "tags": [
+  "transformers",
+  "pytorch",
+  "bert",
+  "feature-extraction",
+  "text-embeddings-inference",
+  "endpoints_compatible",
+  "region:us"
+ ],
+ "verdict": "no licence stated (nothing forbids research use)"
+}

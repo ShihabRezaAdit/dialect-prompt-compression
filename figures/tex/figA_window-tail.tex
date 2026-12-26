@@ -1,0 +1,16 @@
+% Figure 'figA_window-tail' of the paper. Styles: figures/tex/preamble.tex. Numbers inside the GENERATED FIGURE
+% blocks are recomputed from results/summary/ by reproduce/make_figures.py.
+\begin{tikzpicture}[font=\figfont]
+  \begin{axis}[paper,name=wt,width=170pt,height=92pt,ybar=1pt,ymin=0,ymax=1.08,ytick={0,0.2,0.4,0.6,0.8,1.0},yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1},xtick={0,1,2,3},xticklabels={{SQuAD\\SAE},{SQuAD\\AAE},{Tweets\\SAE},{Tweets\\AAE}},xticklabel style={align=center},xmin=-0.6,xmax=3.6,xmajorgrids=false,extra y ticks={},ylabel={word keep rate (LLMLingua, $\rho=0.50$)},ylabel style={},legend style={legendbox,at={(0.5,1.03)},anchor=south,legend columns=3,/tikz/every even column/.append style={column sep=4pt}},legend image code/.code={\draw[#1,sharp corners] (0pt,-2.5pt) rectangle (6pt,3pt);}]
+    % >>> GENERATED FIGURE app-window-tail-0 (reproduce/make_figures.py)
+    \addplot[ybar,bar width=8pt,draw=black,line width=0.5pt,fill=cSAE] coordinates {(0,0.3758) (1,0.3995) (2,0.3031) (3,0.2451)};
+    \addlegendentry{in windows}
+    \addplot[ybar,bar width=8pt,draw=black,line width=0.5pt,fill=cAAE] coordinates {(0,0.9996) (1,0.9995) (2,0.7881) (3,0.9353)};
+    \addlegendentry{tail (not compressed)}
+    \addplot[ybar,bar width=8pt,draw=black,line width=0.5pt,fill=white,postaction={pattern=north east lines,pattern color=cAAE}] coordinates {(0,0.1207) (1,0.1226) (2,0.1052) (3,0.0804)};
+    
+% <<< END GENERATED FIGURE app-window-tail-0
+    \addlegendentry{straddling}
+  \end{axis}
+  \draw[figframe] ($(current bounding box.south west)+(-4pt,-4pt)$) rectangle ($(current bounding box.north east)+(4pt,4pt)$);
+\end{tikzpicture}%

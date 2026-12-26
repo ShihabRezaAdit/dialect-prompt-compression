@@ -1,0 +1,15 @@
+{
+ "replaced_by_original": {
+  "redial|A": 0,
+  "redial|S": 0,
+  "squad|A": 0,
+  "squad|S": 0
+ },
+ "texts": 5932,
+ "unchanged": {
+  "redial|A": 88,
+  "redial|S": 435,
+  "squad|A": 2,
+  "squad|S": 795
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "answer_yes": 150,
+ "answer_yes_wilson95": [
+  0.9750297556319235,
+  1.0
+ ],
+ "content_yes": 137,
+ "content_yes_strict_d5": 136,
+ "content_yes_strict_wilson95": [
+  0.8494360687243842,
+  0.9435881325229135
+ ],
+ "content_yes_wilson95": [
+  0.8573717762637809,
+  0.9486528217252759
+ ],
+ "fluency": {
+  "MINOR": 119,
+  "NONE": 22,
+  "SEVERE": 9
+ },
+ "n": 150,
+ "relabel": {
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "n": 20
+ },
+ "time_habit_shift_yes": 9
+}

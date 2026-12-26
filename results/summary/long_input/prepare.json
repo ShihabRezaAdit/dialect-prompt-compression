@@ -1,0 +1,13 @@
+{
+ "candidates": 6947,
+ "drawn": 2000,
+ "eligible": 6925,
+ "excluded_by_limit": 22,
+ "excluded_by_rule": {
+  "paragraph_gpt2": 22
+ },
+ "questions": 7405,
+ "render_jobs": 21924,
+ "trial": false,
+ "yes_no_dropped": 458
+}

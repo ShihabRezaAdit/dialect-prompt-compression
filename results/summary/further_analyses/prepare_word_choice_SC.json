@@ -1,0 +1,16 @@
+{
+ "aave_words_by_block": {
+  "equal": 224273,
+  "insert": 4232,
+  "replace": 30219,
+  "tie": 3773
+ },
+ "passages": 2042,
+ "prompts_per_model": 38068,
+ "words_kept": {
+  "SAE words kept whole": 0.608361032702762,
+  "normal AAVE output": 0.609916736110798,
+  "projected AAVE": 0.6193123377791017,
+  "rebuilt AAVE": 0.6046770435131466
+ }
+}
